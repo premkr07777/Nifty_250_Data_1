@@ -1,0 +1,18 @@
+# ---- EDIT THIS FILE ----
+tracking_start: "2026-12-05"
+tracking_end:   "2027-06-05"      # ~6 months; tracker auto-stops after this date
+
+selection:
+  mode: auto                      # auto = model screens Nifty 250 and picks the 5 stocks
+                                  # manual = you choose them in manual_stocks below
+  rescreen_every_days: 7          # re-run the full Nifty 250 research every week
+  max_per_sector: 2               # diversification rule for the 5 picks
+  min_daily_turnover_cr: 10       # ignore illiquid stocks (avg daily traded value, Rs crore)
+
+# Stocks you ALREADY OWN. Always tracked (they take slots out of the 5),
+# and get ADD / HOLD / SELL advice with your profit/loss. Leave empty [] if none.
+portfolio: []
+#  - symbol: TCS
+#    buy_price: 3900
+
+manual_stocks: []                 # only used when mode: manual, e.g. [RELIANCE, INFY]

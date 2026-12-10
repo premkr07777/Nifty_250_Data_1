@@ -1,0 +1,7 @@
+yfinance>=0.2.40
+pandas
+numpy
+feedparser
+requests
+pyyaml
+tabulate
