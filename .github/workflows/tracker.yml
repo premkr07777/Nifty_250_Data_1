@@ -1,0 +1,39 @@
+name: Stock Tracker
+on:
+  schedule:            # GitHub cron is UTC. IST = UTC + 5:30
+    - cron: "30 1 * * *"    # 07:00 IST
+    - cron: "30 3 * * *"    # 09:00 IST
+    - cron: "30 7 * * *"    # 13:00 IST
+    - cron: "30 9 * * *"    # 15:00 IST
+    - cron: "30 13 * * *"   # 19:00 IST
+  workflow_dispatch:
+    inputs:
+      force_rescreen:
+        description: "Re-run Nifty 250 screening now (true/false)"
+        default: "false"
+permissions:
+  contents: write
+concurrency:
+  group: tracker
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11", cache: pip }
+      - run: pip install -r requirements.txt
+      - name: Run tracker
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+          FORCE_RESCREEN: ${{ inputs.force_rescreen }}
+        run: python tracker.py
+      - name: Commit results
+        run: |
+          git config user.name "stock-tracker-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A reports data
+          git diff --staged --quiet || (git commit -m "Update $(date -u +'%Y-%m-%d %H:%M UTC')" && git pull --rebase && git push)
