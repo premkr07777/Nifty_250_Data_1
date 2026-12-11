@@ -1,12 +1,12 @@
-# Tech Mahindra Limited (TECHM) - 11 Dec 2026, 22:13 IST
+# Tech Mahindra Limited (TECHM) - 12 Dec 2026, 01:29 IST
 **Why it is on the watchlist:** Score 6.8: 3M +23%, 6M +33%, fundamentals +3, news +0
 
-## Signal: **BUY**
-Score +4.5 (technical +3, fundamental +3, news -1 x1.5)  Confidence: low (no AI analysis)
+## Signal: **HOLD**
+Score -1.5 (technical -3, fundamental +3, news -1 x1.5)  Confidence: low (no AI analysis)
 
-**Price:** Rs955.5  | 1M +7.7% | 3M +27.8% | 1Y +26.5% | 3Y +70.5%
-**Yearly returns:** {'year_-1_to_-0': 26.5, 'year_-2_to_-1': -7.4}  | Max drawdown 3Y -29% | RSI 65
-**Trend:** price above 200-DMA; 52W range Rs644-963
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': -7.4}  | Max drawdown 3Y -29% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs644-963
 
 ## Company
 Tech Mahindra Limited provides information technology services and solutions in India, the Americas, Europe, and internationally. The company offers TechM AppGinieZ, a software development lifecycle acceleration platform; Swifter.io, a software engineering platform; ADMSNXT Reforge, an application modernization platform; Autonomous Operations Center, an AI-powered operations platform; and New Age Delivery Platform for DevSecOps and engineering. It also provides LitmusT, a quality engineering and intelligent testing platform; TechM Orion, an agentic AI platform; Ops amplifAler 4.0 for IT operations; Email amplifAler for visualization and automation; SDLC amplifAler solutions; Zone insights solutions for monitoring of object movement; synthetic data generation, freightwatch solutions, cognitive process monitoring, and guardrails framework for AI; VerifAI for scaling AI; and MobiLytix for marketers. In addition, the company offers netOps.ai, an automated cloud platform; AftEAZE solution for warranty and aftermarket problems; AI maturity assessment, generative AI studio, and generative AI performance monitoring; Vision amplifAler, a vision-based solution; Document amplifAler, a digital assistant; and AI-led care, forecasting workbench, AI store, AI adoption, AIOps solution suite, intelligent asset inspection platform, and legal artificial assistant. Further, the company provides business process services, such as consulting CoE and business-process-as-services; Navixus, a digital
@@ -14,12 +14,9 @@ Tech Mahindra Limited provides information technology services and solutions in 
 **Management:** Mr. Mohit  Joshi - CEO, MD & Director; Mr. Rohit  Anand - Chief Financial Officer; Mr. Atul  Soneja - Chief Operating Officer; Ms. Ruchie  Khanna - Company Secretary & Compliance Officer; Ms. Pallavi  Katiyar - Chief Information Officer; Kaustubh  Vaidya C.F.A. - Head of Investor Relations
 **Valuation:** PE 30.713596 | P/B 5.7060447 | ROE 0.19186 | D/E 7.249 | Analyst target 932.70514
 
-## New headlines this run (6)
-- [general] [Tech Mahindra Limited (TECHM.NS) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qaDhnVXNPbEtzVzdxeWJmTW5NVnJCVE9McldQbF8wYm1LblBxWWlDRFRDVXZucDFVZDlCSkJPZFR6MTA5cU1yVU5vR0NKMkRVMWprNWVDcw?oc=5) - Yahoo Finance UK
-- [general] [Tech Mahindra ESOP Trust Transfers 2,454 Shares Under PSP 2025 - Kalkine India](https://news.google.com/rss/articles/CBMizAFBVV95cUxNZi1kWjFvcWNqY3lIRXdFX0xLUjd2UkZUaXA0NDVSR0NTeW1kUWp4WW5SNnBtTHVaSHJkMHhfd3F4MkYyOHlDeE1qb1RIM0xGRDJaT2J6V3dHNk9vTHBHZW9CM0x4ZVNrV3BoaFVBZGJzc29TSjNfTnV3NGxxZVl1Y1RLbVpGUnl4U09GZ1A2VXVWUHY5U0VzOEtwclhHaE93Q3cxaXYwQzdzaEswTmFXV3Q4UlFOcTE1UVhzYXg5Y3FuT0t0WE9nbklHdXM?oc=5) - Kalkine India
-- [general] [Tech Mahindra Announces Launch of Agentic Ai Platform for Post-Market Surveillance in Life Sciences and Healthcare - www.marketscreener.com](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQlhEUXNmcFRHNk1rbTduaTZmSFZNbkYtdmtmRmxoT0I3SjRJbjJSa1ZMTzY2ZnoxeTBMenFObUZuUE5VeW5JV2hyTTMyWDdmdWZ6UjRWcFRObnpoLUNmb2hJTGtvTzJfbHc1MVN0MmQ3TW1MMy1tMVdwbFZ0dEY0OF9yRjNXYUlZU04xUV83MkVQUXlxMVF5aUNFSXNMcGpaczBvVjFWa2V6VzFsQkFmUTdXcnNzZzhjeTlZeFh1T2V6Y1FxS2tGT09aQmNYYXFPZUpTOHYtYmRVMmFJbEZwT0ZtT0lUSTg?oc=5) - www.marketscreener.com
-- [general] [Divgi TorqTransfer net profit jumps 146% YoY in Q2FY27 - scanx.trade](https://news.google.com/rss/articles/CBMitgFBVV95cUxNQy1GOE9fLXZRSFVCaGozYVZnYjI4WHphVnJpVU9qdHhqSWMwWUdwRnU0Yk5SLXBzR1VlcmJZemFra3RXaVN0MXhBM3o2SjRtOHk1UmlDZ2dxLVhIUVIwOW5xLWJLaDFia2VBSmZfVzREYWl0RWZxV3ctRDh0eHV0NEVwNUc5dEJscEFudGJrbFRrYWZ4ell3a2RiZUpEbVo3T3pIMzRYTjRJRUJoYXg0V3dpZWU5UQ?oc=5) - scanx.trade
-- [general] [Infosys Limited (INFY.NS) stock price, news, quote and history - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yalQ5UEVUam1yTTFraUdrZXFSOHpCVjFISnU2azRaSTBIOGI2WlhXUFdCdmpBSUQ5aTJBWlBaVjdacEp5ZkVHX0VSNzZnWGRTVUNnejFB?oc=5) - Yahoo Finance Australia
-- [general] [Tech Mahindra incorporates new step-down subsidiary Comviva Technologies (Thailand) - Business Upturn](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbDlZT2lNcVd3MDkycnBjYlMxV0lQVUFMNGprQ2NER1d3MTZwb3JSMXJhNlgwa05EX0Y5MkFadGc5a3MxeGthclQ1YmdZenpKUllwQTR5eGoxR3NNRVFxc2thcXhzR0laY0IxSzZBMm9xZUIxSUJnVk9QajNpMFlPZXNXY0FMeEdoSndfMkFqTU9aaE42SjZUWl8yZ2c4YXE1R1J2T3RxcURJdTdodENZcGRQT0lQSHRDR2c?oc=5) - Business Upturn
+## New headlines this run (3)
+- [general] [Tech Mahindra Limited (TECHM.BO) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiV0FVX3lxTE96Y1d3cXl6RHlPV2NaX3h6OGRSOXlfY2xBeUN4SXhIMUgxcDhKSlJxZ2pEM2ZFN21JRE01RkxWZnAybVJ4cHRRSXREd0NFVjFRRmZJXzVqTQ?oc=5) - Yahoo! Finance Canada
+- [general] [Mahindra & Mahindra Limited (M&M.NS) stock price, news, quote and history - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NemY1VG1vNGNUc3JCSkhNQ1p1LVRuWlFfdF9wVnNjQlVrekNxYmdlam9wbjh0a3k2SVdaa1hlRmNNaTdxTkdELVZ4M3V5cWRoUTBIY2habw?oc=5) - Yahoo Finance Australia
+- [deals] [Tech Mahindra's internal AI rollout and client delivery - Kalkine India](https://news.google.com/rss/articles/CBMivAFBVV95cUxPeE12ZkVPR0lqYWIwUTBLeHhPeW5wcEdFSnBGejZjSU5XSG5EVnNKYXhlZ25iMWhXZVFnVVJxWUx4UTZxVGktMlRYVUZqelZLUmdidlp3TUdBX1V4ZmFyNWZRR0ozLXhRWm1DU0E2WTZvUXVyUHIyMmtyRFQ0Q29DUUN0Y2xnZEF2NmpTekY1bjRWRXJON1BGYkY1bjNkTnJFQlNyVFk4LVpXMFNxZW9tZGUtYkF0MnZTQ29ldw?oc=5) - Kalkine India
 
 _Automated research, not financial advice._
