@@ -1,4 +1,4 @@
-# Tech Mahindra Limited (TECHM) - 12 Dec 2026, 06:11 IST
+# Tech Mahindra Limited (TECHM) - 12 Dec 2026, 08:12 IST
 **Why it is on the watchlist:** Score 6.8: 3M +23%, 6M +33%, fundamentals +3, news +0
 
 ## Signal: **HOLD**
@@ -12,9 +12,9 @@ Score -1.5 (technical -3, fundamental +3, news -1 x1.5)  Confidence: low (no AI 
 Tech Mahindra Limited provides information technology services and solutions in India, the Americas, Europe, and internationally. The company offers TechM AppGinieZ, a software development lifecycle acceleration platform; Swifter.io, a software engineering platform; ADMSNXT Reforge, an application modernization platform; Autonomous Operations Center, an AI-powered operations platform; and New Age Delivery Platform for DevSecOps and engineering. It also provides LitmusT, a quality engineering and intelligent testing platform; TechM Orion, an agentic AI platform; Ops amplifAler 4.0 for IT operations; Email amplifAler for visualization and automation; SDLC amplifAler solutions; Zone insights solutions for monitoring of object movement; synthetic data generation, freightwatch solutions, cognitive process monitoring, and guardrails framework for AI; VerifAI for scaling AI; and MobiLytix for marketers. In addition, the company offers netOps.ai, an automated cloud platform; AftEAZE solution for warranty and aftermarket problems; AI maturity assessment, generative AI studio, and generative AI performance monitoring; Vision amplifAler, a vision-based solution; Document amplifAler, a digital assistant; and AI-led care, forecasting workbench, AI store, AI adoption, AIOps solution suite, intelligent asset inspection platform, and legal artificial assistant. Further, the company provides business process services, such as consulting CoE and business-process-as-services; Navixus, a digital
 
 **Management:** Mr. Mohit  Joshi - CEO, MD & Director; Mr. Rohit  Anand - Chief Financial Officer; Mr. Atul  Soneja - Chief Operating Officer; Ms. Ruchie  Khanna - Company Secretary & Compliance Officer; Ms. Pallavi  Katiyar - Chief Information Officer; Kaustubh  Vaidya C.F.A. - Head of Investor Relations
-**Valuation:** PE 30.862404 | P/B 5.7060447 | ROE 0.19186 | D/E 7.249 | Analyst target 932.70514
+**Valuation:** PE 30.713596 | P/B 5.7060447 | ROE 0.19186 | D/E 7.249 | Analyst target 932.70514
 
 ## New headlines this run (1)
-- [general] [LTM Limited (LTM.BO) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YYXhfRHVkMElQM3YxR1N4NzM3bElVWk03VTlNdDAtYnRvbGpISFlWQW1kdnpKeFlNTm5uZ0gyODc5ZWtWNXdpc3NTd1gyY1dFZzVic3FSa3JfZ19VdERLblVsUDk?oc=5) - Yahoo! Finance Canada
+- [general] [Scale at Speed: Enterprise AI Insights | TechM S/N Magazine - Tech Mahindra](https://news.google.com/rss/articles/CBMijAFBVV95cUxOODZmQWRJQlVuSjdNdDBHNmFwZlRacFdFOFZoRkdEdGp2UnRsaXVHWmdGUGpFT09KMFB1ZDNhNlppUUd4dkNyd1Zfd2t6SXFnQm1rdGdsdjgyMFo2YTlocDhxUmVhYlNzNHhHaEZacksxRXZyMHZnUXZ2Ui14d3BKS21La0tHSW42elg0Tw?oc=5) - Tech Mahindra
 
 _Automated research, not financial advice._
