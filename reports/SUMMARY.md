@@ -1,4 +1,4 @@
-# Summary - 12 Dec 2026, 01:29 IST
+# Summary - 12 Dec 2026, 06:11 IST
 
 Ranked best -> weakest:
 
@@ -7,5 +7,5 @@ Ranked best -> weakest:
 | UNOMINDA   |     nan | BUY      | BUY      |     3   |     0 |
 | KALYANKJIL |     nan | HOLD     | HOLD     |     0   |     0 |
 | MCX        |     nan | HOLD     | HOLD     |    -1.5 |     0 |
-| TECHM      |     nan | HOLD     | HOLD     |    -1.5 |     3 |
-| NYKAA      |     nan | HOLD     | HOLD     |    -1.5 |     1 |
+| TECHM      |     nan | HOLD     | HOLD     |    -1.5 |     1 |
+| NYKAA      |     nan | HOLD     | HOLD     |    -1.5 |     0 |
