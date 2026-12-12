@@ -1,4 +1,4 @@
-# FSN E-Commerce Ventures Limited (NYKAA) - 12 Dec 2026, 21:16 IST
+# FSN E-Commerce Ventures Limited (NYKAA) - 13 Dec 2026, 00:18 IST
 **Why it is on the watchlist:** Score 6.7: 3M +9%, 6M +41%, fundamentals +3, news +0
 
 ## Signal: **BUY**
