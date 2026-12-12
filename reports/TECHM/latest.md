@@ -1,4 +1,4 @@
-# Tech Mahindra Limited (TECHM) - 12 Dec 2026, 08:12 IST
+# Tech Mahindra Limited (TECHM) - 12 Dec 2026, 12:09 IST
 **Why it is on the watchlist:** Score 6.8: 3M +23%, 6M +33%, fundamentals +3, news +0
 
 ## Signal: **HOLD**
@@ -15,6 +15,6 @@ Tech Mahindra Limited provides information technology services and solutions in 
 **Valuation:** PE 30.713596 | P/B 5.7060447 | ROE 0.19186 | D/E 7.249 | Analyst target 932.70514
 
 ## New headlines this run (1)
-- [general] [Scale at Speed: Enterprise AI Insights | TechM S/N Magazine - Tech Mahindra](https://news.google.com/rss/articles/CBMijAFBVV95cUxOODZmQWRJQlVuSjdNdDBHNmFwZlRacFdFOFZoRkdEdGp2UnRsaXVHWmdGUGpFT09KMFB1ZDNhNlppUUd4dkNyd1Zfd2t6SXFnQm1rdGdsdjgyMFo2YTlocDhxUmVhYlNzNHhHaEZacksxRXZyMHZnUXZ2Ui14d3BKS21La0tHSW42elg0Tw?oc=5) - Tech Mahindra
+- [general] [Primer: Tech Mahindra (TECHM IN) - Dec 2026 - Smartkarma](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcExBaHJGOGZlSzlnQ09nNEh5ZjBaaDJBZDJpZ0RSZmNzTDh3a1A1Tm5KREJySnMyanU1OUJWZ0FiV2FtUGFGa1hNSjlSNkFuWHlyM0FoaDBncXpZM0FFZjZnM2NodlpXNUdKbUh6UW9WblRDSzFYV2RrNWpSc3RieGlkOEZfSUo0TW5HSmxFazY5VEtaMU5ZNERzQnNNSWpaMGhJZGh5eWs?oc=5) - Smartkarma
 
 _Automated research, not financial advice._
