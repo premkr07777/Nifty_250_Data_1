@@ -1,4 +1,4 @@
-# FSN E-Commerce Ventures Limited (NYKAA) - 13 Dec 2026, 23:48 IST
+# FSN E-Commerce Ventures Limited (NYKAA) - 14 Dec 2026, 04:28 IST
 **Why it is on the watchlist:** Score 6.7: 3M +9%, 6M +41%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,7 +14,6 @@ FSN E-Commerce Ventures Limited, through its subsidiaries, manufactures, sells, 
 **Management:** Ms. Falguni Sanjay Nayar - Founder, Executive Chairperson, MD & CEO; Mr. Padmanabhan  Ganesh - Chief Financial Officer; Mr. Chetan Rajendra Sharma - VP, Group Company Secretary & Compliance Officer; Ms. Adwaita  Nayar - Executive Director; Mr. Anchit  Nayar - Executive Director; Mr. Rajesh  Uppalapati - Chief Technology Officer
 **Valuation:** PE 336.1607 | P/B 65.52384 | ROE 0.20768 | D/E 89.469 | Analyst target 362.8889
 
-## New headlines this run (1)
-- [general] [Alibaba Group Holding Limited (BABA.BA) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nbmtOWU8wVDlUbTJ5TzFKbFc4VjE1OTNXWmxTYTRCbkFyWWplTVNlUVhHdXFQTEZ3VXluN3dfOVl4dUhqcmFTVkt6Z0l0NTd5dE5mbU5B?oc=5) - Yahoo! Finance Canada
+## New headlines this run (0)
 
 _Automated research, not financial advice._
