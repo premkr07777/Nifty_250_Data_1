@@ -1,4 +1,4 @@
-# FSN E-Commerce Ventures Limited (NYKAA) - 13 Dec 2026, 10:48 IST
+# FSN E-Commerce Ventures Limited (NYKAA) - 13 Dec 2026, 20:10 IST
 **Why it is on the watchlist:** Score 6.7: 3M +9%, 6M +41%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -15,6 +15,6 @@ FSN E-Commerce Ventures Limited, through its subsidiaries, manufactures, sells, 
 **Valuation:** PE 336.1607 | P/B 65.52384 | ROE 0.20768 | D/E 89.469 | Analyst target 362.8889
 
 ## New headlines this run (1)
-- [products] [Nifty remains rangebound; Nykaa, MOFSL among 3 stocks ideas by Ajit Mishra - Business Standard](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd0hQeEw5Z0hxaTlCM3hUTG9sV3VNSDhrclRVVFRqYzE4ckZ6dm1TeXpzZWgxRm1DS2NaTkNTcEZIMDVvU3R2TXdGbjZmdlRKUHVQby1RYmdpMG5uOENHZU05NkVlX08zLVhCMnZvbWNyd2FFVVV6ZE51ZUtVUFJsSU1Dd2RtZzhIYnJIUEpZTEJpSDlWTExPNllsWjBxSktzcm83RWZQcnJKN0l3QVB1S2F6NXlXLTBnX2xWT1ZUZGpKLU1ocnljaXRmUkdkQ2VvMTVxcmJn?oc=5) - Business Standard
+- [products] [Nykaa: Exclusive distribution and haircare rituals - Kalkine India](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVUdHd081a2RrRm51X3F2bE5UanE3blpKdVlZYVI5RkFEb2k3VkJ0ZlNISEN2TE9iYzlTSG9jNkFxcm5BUjNpVVVYcU5HcWR1YWZ1VVo4bHZBRkxGM1JSSmYwaTZ4M2tHZW9Tc3BQanN4Q2NKYXE0eVlUNmtHMjNYUjY3X0dqSnF3X0xIdk0tVmp3d3k3YWlaWEc0ai1hMWtMNHpXVWxKcmF3T1M5TDB6aENmOVdYcnQx?oc=5) - Kalkine India
 
 _Automated research, not financial advice._
