@@ -1,4 +1,4 @@
-# Multi Commodity Exchange of India Limited (MCX) - 13 Dec 2026, 20:10 IST
+# Multi Commodity Exchange of India Limited (MCX) - 13 Dec 2026, 23:48 IST
 **Why it is on the watchlist:** Score 8.4: 3M +23%, 6M +50%, fundamentals +3, news +1
 
 ## Signal: **BUY**
@@ -15,6 +15,6 @@ Multi Commodity Exchange of India Limited, a commodity derivatives exchange, pro
 **Valuation:** PE 70.83836 | P/B 21.005438 | ROE 0.44389 | D/E 0.182 | Analyst target 3950.0
 
 ## New headlines this run (1)
-- [products] [Multi Commodity Exchange of India (NSEI:MCX) Stock Price - Simply Wall St](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1mbW5DTzVVOXkxaDVtWE9lOEhrRUZJUjhsZGJHZkRfa3hEdy1jU01TTEp4TWQtRFFmWWFkcVQwNmNlSDFGTUlVTkt0X3g?oc=5) - Simply Wall St
+- [deals] [Multi Commodity Exchange Of India Stock Price Forecast. Should You Buy MCX.NS? - StockInvest.us](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBoRlFtdUloYWc0TjBoMVdrMHpEdUt4Z29NT0RPcHZ0SlJsQldFVDBqcHk1cHdzMFhjMHp6U19VNlROSi1CckxEQkpGOA?oc=5) - StockInvest.us
 
 _Automated research, not financial advice._

@@ -1,4 +1,4 @@
-# FSN E-Commerce Ventures Limited (NYKAA) - 13 Dec 2026, 20:10 IST
+# FSN E-Commerce Ventures Limited (NYKAA) - 13 Dec 2026, 23:48 IST
 **Why it is on the watchlist:** Score 6.7: 3M +9%, 6M +41%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -15,6 +15,6 @@ FSN E-Commerce Ventures Limited, through its subsidiaries, manufactures, sells, 
 **Valuation:** PE 336.1607 | P/B 65.52384 | ROE 0.20768 | D/E 89.469 | Analyst target 362.8889
 
 ## New headlines this run (1)
-- [products] [Nykaa: Exclusive distribution and haircare rituals - Kalkine India](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVUdHd081a2RrRm51X3F2bE5UanE3blpKdVlZYVI5RkFEb2k3VkJ0ZlNISEN2TE9iYzlTSG9jNkFxcm5BUjNpVVVYcU5HcWR1YWZ1VVo4bHZBRkxGM1JSSmYwaTZ4M2tHZW9Tc3BQanN4Q2NKYXE0eVlUNmtHMjNYUjY3X0dqSnF3X0xIdk0tVmp3d3k3YWlaWEc0ai1hMWtMNHpXVWxKcmF3T1M5TDB6aENmOVdYcnQx?oc=5) - Kalkine India
+- [general] [Alibaba Group Holding Limited (BABA.BA) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nbmtOWU8wVDlUbTJ5TzFKbFc4VjE1OTNXWmxTYTRCbkFyWWplTVNlUVhHdXFQTEZ3VXluN3dfOVl4dUhqcmFTVkt6Z0l0NTd5dE5mbU5B?oc=5) - Yahoo! Finance Canada
 
 _Automated research, not financial advice._

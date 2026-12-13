@@ -1,4 +1,4 @@
-# Tech Mahindra Limited (TECHM) - 13 Dec 2026, 20:10 IST
+# Tech Mahindra Limited (TECHM) - 13 Dec 2026, 23:48 IST
 **Why it is on the watchlist:** Score 6.8: 3M +23%, 6M +33%, fundamentals +3, news +0
 
 ## Signal: **BUY**
