@@ -1,12 +1,12 @@
-# FSN E-Commerce Ventures Limited (NYKAA) - 15 Dec 2026, 16:24 IST
+# FSN E-Commerce Ventures Limited (NYKAA) - 16 Dec 2026, 02:03 IST
 **Why it is on the watchlist:** Score 6.7: 3M +9%, 6M +41%, fundamentals +3, news +0
 
-## Signal: **BUY**
-Score +4.5 (technical +3, fundamental +3, news -1 x1.5)  Confidence: low (no AI analysis)
+## Signal: **HOLD**
+Score -1.5 (technical -3, fundamental +3, news -1 x1.5)  Confidence: low (no AI analysis)
 
-**Price:** Rs376.8  | 1M +4.4% | 3M +9.4% | 1Y +49.2% | 3Y +116.3%
-**Yearly returns:** {'year_-1_to_-0': 49.2, 'year_-2_to_-1': 48.2}  | Max drawdown 3Y -30% | RSI 60
-**Trend:** price above 200-DMA; 52W range Rs235-381
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': 48.2}  | Max drawdown 3Y -30% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs235-381
 
 ## Company
 FSN E-Commerce Ventures Limited, through its subsidiaries, manufactures, sells, and distributes beauty and lifestyle products in India and internationally. It operates through three segments: Beauty, Fashion, and Others. The company offers makeup for face, eyes, lips, and nails, as well as makeup palettes and tools and brushes; body, eye lip, sun, and hands and feet care products, as well as moisturizers, serums, cleansers, masks, toners, skin tools and supplements, neck creams, Korean beauty products, and specialized skincare; hair care and styling products, as well as tools and accessories; appliances; bath and shower, feminine hygiene, female and male grooming products, hygiene essentials, and oral care; and natural products. It also provides diaper essentials, baby accessories and hygiene, nursing and feeding items, and products for moms; health and wellness, including beauty boosters, daily nutrition, mind and mood, fitness and recovery, intimate wellness, herbal and ayurvedic, and women's health products; men essentials; fragrances; and lingerie, watches, sunglasses, bags, footwear, jewellery, and home essentials. In addition, the company offers marketing support services. It sells its products under various brand names through online portals or websites, such as e-commerce, m-commerce, internet, and intranet, as well as physical stores, stalls, and general and modern trade. The company was incorporated in 2012 and is based in Mumbai, India.
@@ -14,6 +14,14 @@ FSN E-Commerce Ventures Limited, through its subsidiaries, manufactures, sells, 
 **Management:** Ms. Falguni Sanjay Nayar - Founder, Executive Chairperson, MD & CEO; Mr. Padmanabhan  Ganesh - Chief Financial Officer; Mr. Chetan Rajendra Sharma - VP, Group Company Secretary & Compliance Officer; Ms. Adwaita  Nayar - Executive Director; Mr. Anchit  Nayar - Executive Director; Mr. Rajesh  Uppalapati - Chief Technology Officer
 **Valuation:** PE 336.42856 | P/B 65.57605 | ROE 0.20768 | D/E 89.469 | Analyst target 362.8889
 
-## New headlines this run (0)
+## New headlines this run (8)
+- [general] [FSN E-Commerce Ventures Approves 55% Stake in 82 East for ₹40.4 Crore - Multibagg AI](https://news.google.com/rss/articles/CBMieEFVX3lxTE13MF9JTHhRR25NQzlSX1oxbHVqdG1PcVVUVVl6dmpvalRlYmdvNzdyNmc2NkNEdFlQUGh6dHdnNmJ3dHk5R2VpVWpBVWdfRmQtNGFwRVFkb3VCTHdYc3FpS2RGN3lQZWlLWFM2allQZHRjMmxLQjRqMQ?oc=5) - Multibagg AI
+- [general] [Nykaa acquires majority stake in Deepika Padukone's skincare brand 82 East - scanx.trade](https://news.google.com/rss/articles/CBMisAFBVV95cUxNZWtoT0d2eHdIeGVCRXg0dzFsZ3ItdzZPZ3Vjb3Bva0pwVmtYU0tLQ2xDOTNyR1g1bU1Jb0ZCdm95X3hQeWtES1QyQ3BHWm90UU1vQU53dnAwbVMtaVB2Sm5WS0J5TzhHeXBHVk9PTWxBUzdnZlV6Vk9Cc01Odk1sWFZzc2JFV29aTTd2cHFfRTl5ZXZ1RWxLbXlyLXkzc09QTmVpb0l0Q0FlVXlHaTlldw?oc=5) - scanx.trade
+- [general] [Nykaa Expands House of Nykaa Portfolio with a majority stake in Deepika Padukone's 82 East | EquityBulls - Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1TWlBDNmh4QnZwTGFTVmEtZFRMU3l0cTdSdjNGZThwaUhxRkVLTWRoWThBdFItSEhFTndZ?oc=5) - Howl.Link
+- [general] [Nykaa Acquires 55% Stake in 82 East for Rs 40.4 Crore - Kalkine India](https://news.google.com/rss/articles/CBMixwFBVV95cUxPbGVpcWYxOFIxSFFuUFJsWnFTdE9oT2xNT1A4TGNLSnJMRjhXbEZsMTY1Rnh2YjludHNCYlVTczcwVkVKczVCbWRycnBsWUZaSUNUX1FvRHdvUGgwOE5ma19kbHZnakZEM1YxUnJOdkZJZXRFUUIwM0JwU3M5NWRwdGRfdXVvQVdLVzBtQTJ2eF9vRUhGaF8wblJpMjNoNXEyNnhEcnREMWFfOFlUOWNUZ3NRdVNhMV9VVnVjUTVXNGx4bVVINkJv?oc=5) - Kalkine India
+- [general] [Nykaa to Buy 55% of 82 East for Up to Rs 40.4 Crore Cash - Multibagg AI](https://news.google.com/rss/articles/CBMimgFBVV95cUxOOHZyWHNtSU1VZ1EzdkZGWk9WWEQwZnQxU3h4RHBGOWd2RFBIc2lwTENpRHkxenBwSS1RaVJZS2RBdjc4ZHpLbW9zRk02UXZnNGtQWEpBTWR1b0JZOHV1OTY5eFh1ZzJVR2tTR2hYQUhtclNCU294eDN0c1o2RkxUcmpORlFoQk1vR0dpeHJRdHF3ZGhnRWtXdUxn?oc=5) - Multibagg AI
+- [general] [FSN E-Commerce Ventures to acquire 55% stake in DPKA Universal Consumer Ventures for up to INR 40.4 Crores - Business Upturn](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWjZtTnU0SExxd1M1VUNhRG40dFpHOU5hc1J0S3Ffa1BBVzQ1S3FLUFdjLUxydmxFZnBXZUdna05JamdTTlNiblMwYk5GQjhtV3RnRFlDX05WOUlaU2p6WmRlS283RnplckJpaXNRNFdvNE11Y05KbWk4c0RreWt1NVA2OFM3TU5HMGg0Q1BQYXk5ZUtiOXg2QWNNMHRPQWJzM1BWazJqNFZMUzRoMW53TDF1OFZvNTQtZWRLNjJxekl2bE5jeDFVclA0OVBpT3dfUWNNWE90cFVqZw?oc=5) - Business Upturn
+- [general] [Nykaa acquires 55% stake in Deepika Padukone’s 82°E for Rs 40.4 crore - The Economic Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxPRnhHQ3RrNXBRVFB3UmNHZzg5RUk0cDYxNjZfeW93TWwwYmhlNktWb01WR3pmcFZLdDB1QkktUlNPNU9xODl3NzZ6dnlHZjZnQ3prenN1eDd1UTBkbXIwcWF4cWxsRGJsM2tOLURnR2x4WXRMbUJINTlDSUozX1VGeEdFNmp1bkg0WGNPbjc2ZF9sVWVDMWQ3RUU3SXdQWC1faDNBQnpkRnJHdC01cnZ0VW90MjluZ21RM05OWENuV2h2X1JvMFExUkE1Q3BJNWFKdm1IUi1QRTRhSU5vbnJOQjY0RkJ0SDVKbkZKUld3LTVJOGZ3TnNGVDZZLTQ0TDUxTFNiMG9n0gGLAkFVX3lxTE1xWHRwOTg0QzJ6eWZGSTBSSGtJOF90SnFUbGpvZnpMaFpKRmUxZzZSVnN4SERvNkwzZG1aN0IyZHNFSWlrcFNxb2Y1b0V5ZG5UMU5EajR5ckJlY2Q4MkpwRllxdXNWS2FXd0lzZ0JFTG5KSGdyeDNNOFhHU1RPNUV3WHg1bzhvWW5fTktSTHd2OHlmNHFoMVJPemRvQkJzeVNidF9iMzBxaXZYTlNCNlNfdF9wcW41bW9uUFNKNWhtTGNiM3kyS0NacjZVbnFQSkw0bkFCbUwzNTc4WEFBSzVCa0N2ajQwQk5EN2txbFl3YWt5Vkl4NWw4Qm1HNWxWd2ZWN3ZTSEpFb2hCWQ?oc=5) - The Economic Times
+- [deals] [Nykaa acquires majority stake in Deepika Padukone's 82 East - Multibagg AI](https://news.google.com/rss/articles/CBMikgFBVV95cUxORHg1RUlNbU82d3NKZ3Rua3VKbDR6aGRRSEdpNkZkeVlBUmVhRzc2Y2t1Sk5qOXowVjQxMndxdUVGRDRPa1hkZnhmTFYzS1BEdWVsblhqNjREbm1zZ1p3eklYbXd4N2sxSzByc04zNFpRUTVCbmpkOXNNQzVZWjVQS3ZxeG9WeUJRMFNUSkhuWnNGQQ?oc=5) - Multibagg AI
 
 _Automated research, not financial advice._

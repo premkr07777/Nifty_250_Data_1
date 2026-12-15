@@ -1,11 +1,11 @@
-# Summary - 15 Dec 2026, 16:24 IST
+# Summary - 16 Dec 2026, 02:03 IST
 
 Ranked best -> weakest:
 
 | symbol     |   price | signal   | action   |   score |   new |
 |:-----------|--------:|:---------|:---------|--------:|------:|
-| UNOMINDA   | 1451.6  | BUY      | BUY      |     7.5 |     1 |
-| KALYANKJIL |  706.5  | BUY      | BUY      |     7   |     0 |
-| MCX        | 3963    | BUY      | BUY      |     6   |     0 |
-| TECHM      |  958.35 | BUY      | BUY      |     6   |     0 |
-| NYKAA      |  376.8  | BUY      | BUY      |     4.5 |     0 |
+| UNOMINDA   |     nan | HOLD     | HOLD     |     1.5 |     3 |
+| MCX        |     nan | HOLD     | HOLD     |     0   |     2 |
+| KALYANKJIL |     nan | HOLD     | HOLD     |     0   |     0 |
+| TECHM      |     nan | HOLD     | HOLD     |     0   |     3 |
+| NYKAA      |     nan | HOLD     | HOLD     |    -1.5 |     8 |
