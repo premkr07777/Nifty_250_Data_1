@@ -1,4 +1,4 @@
-# FSN E-Commerce Ventures Limited (NYKAA) - 16 Dec 2026, 18:09 IST
+# FSN E-Commerce Ventures Limited (NYKAA) - 16 Dec 2026, 20:15 IST
 **Why it is on the watchlist:** Score 6.7: 3M +9%, 6M +41%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,8 +14,6 @@ FSN E-Commerce Ventures Limited, through its subsidiaries, manufactures, sells, 
 **Management:** Ms. Falguni Sanjay Nayar - Founder, Executive Chairperson, MD & CEO; Mr. Padmanabhan  Ganesh - Chief Financial Officer; Mr. Chetan Rajendra Sharma - VP, Group Company Secretary & Compliance Officer; Ms. Adwaita  Nayar - Executive Director; Mr. Anchit  Nayar - Executive Director; Mr. Rajesh  Uppalapati - Chief Technology Officer
 **Valuation:** PE 335.8036 | P/B 65.45423 | ROE 0.20768 | D/E 89.469 | Analyst target 362.8889
 
-## New headlines this run (2)
-- [general] [Nykaa Expands House of Nykaa Portfolio with a Majority Stake in Deepika Padukone's 82 East - Local Samosa](https://news.google.com/rss/articles/CBMiogFBVV95cUxQblJUUVd2TzYxeTBTLUYyZ1lfNWpqRWQ5dFgyT0hMejJyTkRXcHFFNjFwb2lodms5ZmI1QWJ0Ym9tTWxlV2h4VXhUV0R0anhORWExYmVVLWR3N0hRNEZuWG42T2xyWUl3S0w0dFp6M1FhWFlLNjE1bDZUS2M1ZkxCcXBxeXdBWWV4elZRVnA4UmxfSXN3X2RSaXdSUW9zUEY0VWfSAaIBQVVfeXFMUG5SVFFXdk82MXkwUy1GMmdZXzVqakVkOXRYMk9ITHoyck5EV3BxRTYxcG9paHZrOWZiNUFidGJvbU1sZVdoeFV4VFdEdGp4TkVhMWJlVS1kdzdIUTRGblhuNk9scllJd0tMNHRaejNRYVhZSzYxNWw2VEtjNWZMQnFwcXl3QVlleHpWUVZwOFJsX0lzd19kUml3UlFvc1BGNFVn?oc=5) - Local Samosa
-- [general] [Nykaa Acquires Majority Stake in Deepika Padukone's 82°E - Indian Retailer](https://news.google.com/rss/articles/CBMilAFBVV95cUxQYVlQcC1JYXJva2Z0cnViNF9BT0o3WXFEaUZkbjJCcERpOXZGU3FPSG1TSmE4aS1vSnB1Z19mOUlVQUhTZGROV1pMRU9yUmpvYUc3MUZjMGtzc3pHc3ZlWVNlaDRqN1BWelZQazdrRmhhTXRja0dZZjM1YllXRmVXd0dLX1hZOWpaZWVyQ2ZZUjdIRXRN?oc=5) - Indian Retailer
+## New headlines this run (0)
 
 _Automated research, not financial advice._
