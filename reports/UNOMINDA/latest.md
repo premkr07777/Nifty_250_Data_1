@@ -1,4 +1,4 @@
-# Uno Minda Limited (UNOMINDA) - 16 Dec 2026, 20:15 IST
+# Uno Minda Limited (UNOMINDA) - 16 Dec 2026, 23:40 IST
 **Why it is on the watchlist:** Score 6.7: 3M +14%, 6M +31%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -15,6 +15,6 @@ Uno Minda Limited, together with its subsidiaries, manufactures and supplies aut
 **Valuation:** PE 63.178432 | P/B 11.182847 | ROE 0.19396 | D/E 37.171 | Analyst target 1436.8948
 
 ## New headlines this run (1)
-- [results] [Autoline Industries Limited (AUTOIND.NS) Seasonal returns chart - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiakFVX3lxTFBwRW11elpLSjZJbExkdXlYMXRTNlJENTZhRmJaNjJNWGYzWUUzYXR4V2xzcHlKVG84TEhGTUs5VDFTZExDOW5vN2hlY29fX0dvUlNKWFg3WUR6VUdQTlJIc09faW5WQ2VjaUE?oc=5) - Yahoo Finance UK
+- [results] [Piccadily Agro Industries (BSE:530305) - Stock Analysis - Simply Wall St](https://news.google.com/rss/articles/CBMingFBVV95cUxPekw1VXJCcEdmY2lhLTllVm5RT0xFRW9lZXYxdk41WWVkYjM4U2F3YXlrbGZDb0pYem0wd2tTbkRXRVl6cUZfa3hmRVRRTG9aMWlWSklaRGlQWE85N0R6b1N0M2VHZXJUU3JMaTFvWHZ3MG9DZDJBSmh4N0lyaXVmQVNwVGFHd0V2MWlvQVhubUgydWlMeV9yQ0lWd25jZw?oc=5) - Simply Wall St
 
 _Automated research, not financial advice._

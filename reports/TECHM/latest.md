@@ -1,4 +1,4 @@
-# Tech Mahindra Limited (TECHM) - 16 Dec 2026, 20:15 IST
+# Tech Mahindra Limited (TECHM) - 16 Dec 2026, 23:40 IST
 **Why it is on the watchlist:** Score 6.8: 3M +23%, 6M +33%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -15,6 +15,6 @@ Tech Mahindra Limited provides information technology services and solutions in 
 **Valuation:** PE 30.376083 | P/B 5.643341 | ROE 0.19186 | D/E 7.249 | Analyst target 932.70514
 
 ## New headlines this run (1)
-- [general] [LTM Limited (LTM.NS) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiVEFVX3lxTE43ajFScDlqb1dmcHNuNTFQUDdaMFRpMVNId0pGaUhBbnFadkFRalpUUTVoc1RyT2hEZWZCeEk5S05pb01VQkxuTWhYaW96dmdBMW5wNw?oc=5) - Yahoo Finance UK
+- [products] [Best AI Stocks in India - Investing.com](https://news.google.com/rss/articles/CBMieEFVX3lxTE5LNEtHcE9qRHdqUUxpSHRzQkctQ3dEX1hfMWsyVFM3VS0zczl6TEs3elpSUENLUTRqblJiV2g0ekhGSDdqR0IzVXYtQ01DNlZ1eXlLaHdGYkNUM2tiaDU2X2szZ1dEMHNmUVA1Z052RDZoMjZMVEltQg?oc=5) - Investing.com
 
 _Automated research, not financial advice._
