@@ -1,12 +1,12 @@
-# DLF Limited (DLF) - 17 Dec 2026, 21:27 IST
+# DLF Limited (DLF) - 18 Dec 2026, 00:02 IST
 **Why it is on the watchlist:** Score 5.9: 3M +26%, 6M +34%, fundamentals +2, news +0
 
-## Signal: **BUY**
-Score +5.0 (technical +3, fundamental +2, news +0 x1.5)  Confidence: low (no AI analysis)
+## Signal: **HOLD**
+Score -1.0 (technical -3, fundamental +2, news +0 x1.5)  Confidence: low (no AI analysis)
 
-**Price:** Rs807.05  | 1M +5.6% | 3M +29.6% | 1Y +19.3% | 3Y +18.6%
-**Yearly returns:** {'year_-1_to_-0': 19.3, 'year_-2_to_-1': -18.2}  | Max drawdown 3Y -46% | RSI 51
-**Trend:** price above 200-DMA; 52W range Rs498-810
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': -18.2}  | Max drawdown 3Y -46% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs498-810
 
 ## Company
 DLF Limited, together with its subsidiaries, engages in the business of colonization and real estate development in India. The company is involved in the real estate development activities, including identification and acquisition of land, planning, execution, construction, and marketing of projects. The company also develops and sells residential housing projects, including under-construction projects. In addition, it operates and maintains commercial office spaces, as well as retail properties, such as malls, shopping complexes, recreational spaces, and hotels and clubs. In addition, the company engages in leasing, power generation, provision of maintenance services, and hospitality and recreational activities. Further, it owns and operates hotels under the The Lodhi and Hilton Garden Inn. The company was founded in 1946 and is based in Gurugram, India. DLF Limited operates as a subsidiary of Rajdhani Investments and Agencies Private Limited.
