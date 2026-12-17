@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 17 Dec 2026, 15:52 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 17 Dec 2026, 20:00 IST
 **Why it is on the watchlist:** Score 6.9: 3M +27%, 6M +33%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -12,11 +12,11 @@ Score +4.5 (technical +3, fundamental +3, news -1 x1.5)  Confidence: low (no AI 
 The Indian Hotels Company Limited, together with its subsidiaries, owns, operates, and manages hotels, palaces and resorts in India and internationally. It operates through two segments: Hotel Services and Air and Institutional Catering. The company operates hotels under the Taj, Claridges Collection, SeleQtions, Atmanan, Brij, Tajsats, GATEWAY, Vivanta, Ginger, Tree of Life, amã Stays & Trails, Qmin, and Taj Sats brand names. It also provides trails, stays, restaurants, bars, clubs, spas, salons, food and beverages, and boutique services. The Indian Hotels Company Limited was founded in 1868 and is headquartered in Mumbai, India.
 
 **Management:** Mr. Puneet  Chhatwal - MD, CEO & Executive Director; Mr. Ankur  Dalwani - Executive VP & CFO; Mr. Rajendra  Misra - Executive VP & General Counsel; Ms. Melisa  Alva - Senior VP, Compliance Officer & Company Secretary; Ms. Deepika  Rao - Executive Vice President of Select Service Business & Corporate Communications; Mr. Prabhat S. Verma - Chief People Officer
-**Valuation:** PE 57.456535 | P/B 9.311571 | ROE 0.16541 | D/E 22.018 | Analyst target 895.7586
+**Valuation:** PE 57.604908 | P/B 9.311571 | ROE 0.16541 | D/E 22.018 | Analyst target 895.7586
 
 ## New headlines this run (3)
-- [general] [IHCL Expands Its Gateway Portfolio With New Hotel In Dhanbad - Outlook Traveller](https://news.google.com/rss/articles/CBMinwFBVV95cUxNbkh1ZTFlRjlQcGp3Y0ZLNEs1cThBZE5TaENjSGhqYUFCMFNScHhoZWtja2hJTU9NckI4LUNMenhkc0NIRHJLNFVaaUdBYUNRWU9BT3duUUFvTXJPMnBPblFyUkRHMGtwMVBCajFILW9nZlZtdGpMLVota3ctQVdKMlY5Z1ZQRVJFcjZxTEdfX3pIbks4LWhyZ2ZBVnRxZ2s?oc=5) - Outlook Traveller
-- [general] [Taj Madikeri Resort & Spa Strengthens Biodiversity Initiatives - https://safariindia.com/](https://news.google.com/rss/articles/CBMifkFVX3lxTFBiTDNRUDktYkdFbTExWkdIaGkzOTNwVjBRMVJQMFo0Z2pGMEtWeWl2M3VEWmI1Y0JmTy02SEtQSWFrTElqSVNZd09QYmEwM3M3dzV5YzNJVkFiUk1scjlTYWJNR1dHLUFQSWoxU200WnhYaEZwY3lURFJhRlMyZw?oc=5) - https://safariindia.com/
-- [results] [The Indian Hotels Company Stock Price Forecast. Should You Buy INDHOTEL.NS? - StockInvest.us](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yYjE4SWVvV3ctMmotbXdNLVRZd00zb24wel8wVUtadlBuZGRUdEJ3Ylc0QnpPS0RrWE0yQ1gtSEgySU5OVXc2bXNiVDNKeVZaX0E?oc=5) - StockInvest.us
+- [general] [Indian Hotels stock: IHCL signs 80-key Gateway hotel in Dhanbad - AD HOC NEWS](https://news.google.com/rss/articles/CBMivgFBVV95cUxPeW41ejhZN3ViZF94VnctWmxUS0dVWGRCS0F1Z2lHeGZ4SzJvU2xVeXllMDlpZzE4S2VVV2hpRmN4OXlNYzNudjlXODNFM3NrUFQ2M0dUdTVYd1dNQ1k1SzVCcVZ6VGM1MHVuRWpJR3h6UVVUZ0hLT0x6bXR6ZmdXYm02ZEgzdkFaYVFDckNFZjNzbGxxTGs0MnRuRVRTNGx6STUwTUlNV2NCX2ZQNTlsYlh1V3VjMnFaNDhRN2FR?oc=5) - AD HOC NEWS
+- [deals] [Taj Palace, New Delhi, earns Platinum certification for Net Zero Waste to Landfill - Hotelier India](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdmxGYTJqSktEWjFrTGFnZ3BSeGYtRGoxUl95SndqTUJWU2tOZkViV291Mk0zX3U5X1doQ1Q4TWp6cUR4VlhsSlhOeW9tRGp4RFJlbml3N0FvWmw5Q3JLeUgzWGcwRW9icTZLYmFOYy1QTndHbW9DRXhrU2hWX3lQVkZ6Wl92S2VrV0c3Sk5qaENHRDNPWWgxSDNvWHVYalhqYUJCcFNPc21RUWR4TXBfZEFDeGVPZy04WlNuYk9R?oc=5) - Hotelier India
+- [deals] [Oravel Stays (Oyo) IPO Date, Review, Price, Allotment Details - IPO Watch](https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xeUV2MS10R0IyOHRIa0NIdGwtLWhrZE1GWnhwUFd6czU5dHM4MHNjYUpFOUVUVkVDaUw3ZUMtSUY0ZndNNTlkanZnSVJVdHUxM1Q2cGRxOEs?oc=5) - IPO Watch
 
 _Automated research, not financial advice._
