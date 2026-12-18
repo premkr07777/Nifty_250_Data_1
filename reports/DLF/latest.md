@@ -1,4 +1,4 @@
-# DLF Limited (DLF) - 18 Dec 2026, 19:40 IST
+# DLF Limited (DLF) - 18 Dec 2026, 21:23 IST
 **Why it is on the watchlist:** Score 5.9: 3M +26%, 6M +34%, fundamentals +2, news +0
 
 ## Signal: **BUY**
@@ -14,6 +14,8 @@ DLF Limited, together with its subsidiaries, engages in the business of coloniza
 **Management:** Mr. Rajiv  Singh - Executive Chairman of the Board; Mr. Devinder  Singh - MD, CEO & Whole Time Director; Mr. Ashok Kumar Tyagi - MD, CEO & Whole-Time Director; Mr. Badal  Bagri - Group Chief Financial Officer; Mr. Ram Prakash Punjani - Company Secretary & Compliance Officer; Ms. Savitri  Devi Singh - Non-Executive & Non-Independent Director
 **Valuation:** PE 43.004337 | P/B 4.311845 | ROE 0.10311 | D/E 0.69 | Analyst target 819.4783
 
-## New headlines this run (0)
+## New headlines this run (2)
+- [general] [Top 10 Best Luxury Real Estate Developers In India In 2027 - www.inventiva.co.in](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaU9BcFhzNnNNUDE0RzdvelJsRU5UcGliSWpCNXFnUF9LbjZTT2dDMEhkVmh6dHdMNFRiYTI0VXRRZmNOZFF6TmNuc3lSQ1JIV0FJTGlPX0lsVzNpMlV5R0ZORzUwWUNkT0tETnlVMGxNUVRhcGNCbmprTEpaOEVMY3J4OWNMekJDc3VIcnFraWlqTEtJcFgyR1hR?oc=5) - www.inventiva.co.in
+- [products] [DLF promoter group confirms no encumbrance on shares in FY26 - scanx.trade](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMEVFd1BETHZEb2tHZmVraUxFeXNjRVE5eHhiaEt4RFl4LWxoTlljT3dadVFhQXIyaktsTWc1ZnVCTFVLZDZ4M3ZoeGVyREdkX05FMlVNRVVScUd5Q0wxYUs1Nkh4QTdYTm54aEVaQlpQdVF4VVItd0RMUWh2OExrUjM5NHNxdUswS3pxU3ZfRnppTThIS3NhX0pVQmNyaUFKUFNKTjBORnBsT0U2dzV2dm54d2R3TVFo?oc=5) - scanx.trade
 
 _Automated research, not financial advice._

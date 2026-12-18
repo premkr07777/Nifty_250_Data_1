@@ -1,4 +1,4 @@
-# Uno Minda Limited (UNOMINDA) - 18 Dec 2026, 19:40 IST
+# Uno Minda Limited (UNOMINDA) - 18 Dec 2026, 21:23 IST
 **Why it is on the watchlist:** Score 6.8: 3M +21%, 6M +29%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,7 +14,6 @@ Uno Minda Limited, together with its subsidiaries, manufactures and supplies aut
 **Management:** Mr. Ravi  Mehra ACS, FCA - MD & Whole Time Director; Mr. Sunil  Bohra C.A. - Group Chief Financial Officer; Mr. Amit Kumar Jain - Group Chief Technology Officer & CEO - 4W EV; Mr. Parna  Ghosh - Group Chief Information Officer & Data Protection Officer; Ankur  Modi - Head of Treasury, Investor Relations & Corporate Communications; Mr. Tarun Kumar Srivastava - Compliance Officer & Company Secretary
 **Valuation:** PE 60.36826 | P/B 10.685435 | ROE 0.19396 | D/E 37.171 | Analyst target 1436.8948
 
-## New headlines this run (1)
-- [general] [Uno Minda UNOMINDA Trading Window Closed Jan 2027 - Kalkine India](https://news.google.com/rss/articles/CBMixAFBVV95cUxQUElRUjdkcW1xR2tYeUZuSXRjU09MWmZxaXVQRDNTNkFoQ1R5Y082TEVtb2NrV3hlTk9uVmd1eG5LT0dJaWRTdHZGbkZmc2d6dHNBaEZWRzRhS2lMT1NBOHpHRElfdkpUNU1uNjZJSWFxQlg5ZE4tcVpZNldTVHVTNjRJQ2ZsTkkzekJUaWcxcjhyNjV5QlhDOE5RSUR4TWpua3NYOHo3SkcyZDBXaHA2VWEyRFE2WC16Sk10ZjVnWm1XN09m?oc=5) - Kalkine India
+## New headlines this run (0)
 
 _Automated research, not financial advice._
