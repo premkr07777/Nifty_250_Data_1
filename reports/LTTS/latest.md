@@ -1,4 +1,4 @@
-# L&T Technology Services Limited (LTTS) - 18 Dec 2026, 12:22 IST
+# L&T Technology Services Limited (LTTS) - 18 Dec 2026, 15:28 IST
 **Why it is on the watchlist:** Score 7.4: 3M +35%, 6M +32%, fundamentals +2, news +1
 
 ## Signal: **BUY**
@@ -14,6 +14,7 @@ L&T Technology Services Limited operates as an engineering research and developm
 **Management:** Mr. Amit Pal Singh Chadha - CEO, MD & Whole Time Director; Mr. Rajeev Trilokinath Gupta - Chief Financial Officer & Executive Director; Mr. Prasad Vishnu Shanbhag - Company Secretary & Compliance Officer; Mr. Alind  Saxena - President of Strategic Initiatives & Growth Markets and Executive Director; Mr. Mritunjay Kumar Singh - Chief Operating Officer; Mr. Ashish  Khushu - Chief Technology Officer
 **Valuation:** PE 35.336105 | P/B 6.7499537 | ROE 0.20207001 | D/E 7.863 | Analyst target 3903.258
 
-## New headlines this run (0)
+## New headlines this run (1)
+- [general] [Wise Group plc (WISE.L) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LdDNuZmFtSmtNanZJOW9qdXpkZU1kYnI5R3NOcW1jZHQwcDViREpXZXBMX1NQekNIZGgyUnQ3cWg4Tk5RN0VzMTFLWDE4T1BlUWdVeA?oc=5) - Yahoo! Finance Canada
 
 _Automated research, not financial advice._
