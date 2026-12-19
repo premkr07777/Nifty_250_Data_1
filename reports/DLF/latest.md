@@ -1,4 +1,4 @@
-# DLF Limited (DLF) - 18 Dec 2026, 23:43 IST
+# DLF Limited (DLF) - 19 Dec 2026, 12:07 IST
 **Why it is on the watchlist:** Score 5.9: 3M +26%, 6M +34%, fundamentals +2, news +0
 
 ## Signal: **BUY**
@@ -14,7 +14,6 @@ DLF Limited, together with its subsidiaries, engages in the business of coloniza
 **Management:** Mr. Rajiv  Singh - Executive Chairman of the Board; Mr. Devinder  Singh - MD, CEO & Whole Time Director; Mr. Ashok Kumar Tyagi - MD, CEO & Whole-Time Director; Mr. Badal  Bagri - Group Chief Financial Officer; Mr. Ram Prakash Punjani - Company Secretary & Compliance Officer; Ms. Savitri  Devi Singh - Non-Executive & Non-Independent Director
 **Valuation:** PE 43.004337 | P/B 4.311845 | ROE 0.10311 | D/E 0.69 | Analyst target 819.4783
 
-## New headlines this run (1)
-- [management_regulatory] [RMZ Group Appoints Kavita Agrawal as Vice President, Corporate Relations - Realty Plus Magazine](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdURfMENiQXN3X1Z6Ukkwd25rZG9UM0pIMkx4dGh6S1l2NnBxM1huSDY2V0xvNWlrRWxCcmFSVExoR2s3WWdhalJNd0UwemkwRUduR2xtT2huVkhOeno5eGt1TGVYN3NpbExoeHJrNkVmNHhvQ1hRbHdnMjFHWTJESWpOWnRUQ3hjMS1WMnY1WW9VN3ZPNEVUczI4YWVuWFhGbkhodEE1NFdnMnlhbHNFZHlVRzlkdDZHNXdJbjk3R2U?oc=5) - Realty Plus Magazine
+## New headlines this run (0)
 
 _Automated research, not financial advice._

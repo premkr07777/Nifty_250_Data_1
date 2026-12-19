@@ -1,4 +1,4 @@
-# Summary - 18 Dec 2026, 23:43 IST
+# Summary - 19 Dec 2026, 12:07 IST
 
 Ranked best -> weakest:
 
@@ -6,6 +6,6 @@ Ranked best -> weakest:
 |:-----------|--------:|:---------|:---------|--------:|------:|
 | UNOMINDA   |  1377   | BUY      | BUY      |     7.5 |     0 |
 | KALYANKJIL |   725.8 | BUY      | BUY      |     7   |     0 |
-| LTTS       |  4525.2 | BUY      | BUY      |     6.5 |     0 |
-| DLF        |   793   | BUY      | BUY      |     5   |     1 |
-| INDHOTEL   |   904.7 | BUY      | BUY      |     4.5 |     0 |
+| DLF        |   793   | BUY      | BUY      |     5   |     0 |
+| INDHOTEL   |   904.7 | BUY      | BUY      |     4.5 |     1 |
+| LTTS       |   nan   | HOLD     | HOLD     |     1.5 |     1 |
