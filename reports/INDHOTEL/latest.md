@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 19 Dec 2026, 20:36 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 19 Dec 2026, 23:14 IST
 **Why it is on the watchlist:** Score 6.9: 3M +27%, 6M +33%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,7 +14,6 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Management:** Mr. Puneet  Chhatwal - MD, CEO & Executive Director; Mr. Ankur  Dalwani - Executive VP & CFO; Mr. Rajendra  Misra - Executive VP & General Counsel; Ms. Melisa  Alva - Senior VP, Compliance Officer & Company Secretary; Ms. Deepika  Rao - Executive Vice President of Select Service Business & Corporate Communications; Mr. Prabhat S. Verma - Chief People Officer
 **Valuation:** PE 58.254993 | P/B 9.440971 | ROE 0.16541 | D/E 22.018 | Analyst target 895.7586
 
-## New headlines this run (1)
-- [general] [IHCL Hotels in Odisha usher in the festive season with magical Christmas celebrations and spectacular New Year experiences – ODISHA RAY - ODISHA RAY](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQ2s2VXYwT2ZEdkVpVWRiR3ozYXV3NVZTSGNEX0VBU2tEYnRuZVl3eUdUc1N0SG9LQWd3Z0s4aHhiM2pxTlB3QnZBQzlkWWFySzkwaXhEZkEwd1FvRzNTenRnaXNITnhEZ0pqUmwwc1duNjliOFE0RDZncWRCVlJEUlZEUFAxLUpGSTVFT2h1UlU0bV9KVUZVZHRvZXppa3FmUHIwNjVyNkI5Z3hVbW1ESjRSV0x2ZWN3RmNfd3NzMWFPV2s2UklWSlZwWWJwZkpMbWZUNV9OMkYwb1FRblE?oc=5) - ODISHA RAY
+## New headlines this run (0)
 
 _Automated research, not financial advice._
