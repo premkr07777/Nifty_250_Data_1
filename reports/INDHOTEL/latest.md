@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 19 Dec 2026, 18:56 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 19 Dec 2026, 20:36 IST
 **Why it is on the watchlist:** Score 6.9: 3M +27%, 6M +33%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -15,6 +15,6 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Valuation:** PE 58.254993 | P/B 9.440971 | ROE 0.16541 | D/E 22.018 | Analyst target 895.7586
 
 ## New headlines this run (1)
-- [general] [Soulful Conversations with Bithika Anand: Prachi Dave, Managing Partner at Dhaval Vussonji & Associates - Bar and Bench](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOU5hVUdfbTktTTJPWFdFVVNSRUE4d2pnbEFKel9DbzNWM0lodzYwWVhhbkFjZUpSSU9jUnpBSWxGSmdESHdaUktRNU5mZHhBdjRfSXA4M3dOZ0dCdktpTkNBdk1yR3YzR1NNa2dKN2Y4R1h5Wm1UUVJsRWFHb21hZEVRbmdYZ1dhMVZRaHYzSzRmdVZsWnRFQkV4VnZGcjRuNGV3c185NFhQR1MtNUFhdWJNb0k2QXRmbnhMdU1yREZ5N1JTZDEyb2xKWFk4SllzbmR0MFJHanFBUldDTWZlRktR0gHiAUFVX3lxTE85TmFVR19tOS1NMk9YV0VVU1JFQTh3amdsQUp6X0NvM1YzSWh3NjBZWGFuQWNlSlJJT2NSekFJbEZKZ0RId1pSS1E1TmZkeEF2NF9JcDgzd05nR0J2S2lOQ0F2TXJHdjNHU01rZ0o3ZjhHWHlabVRRUmxFYUdvbWFkRVFuZ1hnV2ExVlFodjNLNGZ1VmxadEVCRXhWdkZyNG40ZXdzXzk0WFBHUy01QWF1Yk1vSTZBdGZueEx1TXJERnk3UlNkMTJvbEpYWThKWXNuZHQwUkdqcUFSV0NNZmVGS1E?oc=5) - Bar and Bench
+- [general] [IHCL Hotels in Odisha usher in the festive season with magical Christmas celebrations and spectacular New Year experiences – ODISHA RAY - ODISHA RAY](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQ2s2VXYwT2ZEdkVpVWRiR3ozYXV3NVZTSGNEX0VBU2tEYnRuZVl3eUdUc1N0SG9LQWd3Z0s4aHhiM2pxTlB3QnZBQzlkWWFySzkwaXhEZkEwd1FvRzNTenRnaXNITnhEZ0pqUmwwc1duNjliOFE0RDZncWRCVlJEUlZEUFAxLUpGSTVFT2h1UlU0bV9KVUZVZHRvZXppa3FmUHIwNjVyNkI5Z3hVbW1ESjRSV0x2ZWN3RmNfd3NzMWFPV2s2UklWSlZwWWJwZkpMbWZUNV9OMkYwb1FRblE?oc=5) - ODISHA RAY
 
 _Automated research, not financial advice._
