@@ -1,8 +1,8 @@
-# L&T Technology Services Limited (LTTS) - 19 Dec 2026, 15:04 IST
+# L&T Technology Services Limited (LTTS) - 19 Dec 2026, 18:56 IST
 **Why it is on the watchlist:** Score 7.4: 3M +35%, 6M +32%, fundamentals +2, news +1
 
 ## Signal: **BUY**
-Score +5.0 (technical +3, fundamental +2, news +0 x1.5)  Confidence: low (no AI analysis)
+Score +6.5 (technical +3, fundamental +2, news +1 x1.5)  Confidence: low (no AI analysis)
 
 **Price:** Rs4525.2  | 1M +12.1% | 3M +36.8% | 1Y -1.4% | 3Y -9.1%
 **Yearly returns:** {'year_-1_to_-0': -1.4, 'year_-2_to_-1': -12.5}  | Max drawdown 3Y -46% | RSI 57
@@ -14,6 +14,7 @@ L&T Technology Services Limited operates as an engineering research and developm
 **Management:** Mr. Amit Pal Singh Chadha - CEO, MD & Whole Time Director; Mr. Rajeev Trilokinath Gupta - Chief Financial Officer & Executive Director; Mr. Prasad Vishnu Shanbhag - Company Secretary & Compliance Officer; Mr. Alind  Saxena - President of Strategic Initiatives & Growth Markets and Executive Director; Mr. Mritunjay Kumar Singh - Chief Operating Officer; Mr. Ashish  Khushu - Chief Technology Officer
 **Valuation:** PE 35.296886 | P/B 6.742462 | ROE 0.20207001 | D/E 7.863 | Analyst target 3903.258
 
-## New headlines this run (0)
+## New headlines this run (1)
+- [general] [L&T Technology Services LTTS Promoter Group Re-classification 2026 - Kalkine India](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT0VzdEhKeUlqOThLM0ctcWx6QUhTbkVRQXFxQXRpR1JRSnpSS29FTDBMNzZ2clhUZEhkbktrOVc4SEd5NlFyYmY0anpDbWRWS3BSMUFfU3Z2cVNVOUMtbDc2NDRNRXphcnV0ZVBJWHdOUWVTeVpYTmdacDI5cWRXbFZFMk9HX3dzVWtZNDdQUjNZZ0RCSi04R3dCSXpaQkljV1N5SlhMN2QtZ1RjZjVKZDRNQWdSX1JSX0xsdzRocWZsNmFBZGl6NGJiU0ZjdWE4SU9zNnppOA?oc=5) - Kalkine India
 
 _Automated research, not financial advice._
