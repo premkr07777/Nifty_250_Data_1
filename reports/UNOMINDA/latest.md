@@ -1,8 +1,8 @@
-# Uno Minda Limited (UNOMINDA) - 19 Dec 2026, 12:07 IST
+# Uno Minda Limited (UNOMINDA) - 19 Dec 2026, 15:04 IST
 **Why it is on the watchlist:** Score 6.8: 3M +21%, 6M +29%, fundamentals +3, news +0
 
 ## Signal: **BUY**
-Score +7.5 (technical +3, fundamental +3, news +1 x1.5)  Confidence: low (no AI analysis)
+Score +6.0 (technical +3, fundamental +3, news +0 x1.5)  Confidence: low (no AI analysis)
 
 **Price:** Rs1377.0  | 1M -0.6% | 3M +14.3% | 1Y +11.8% | 3Y +108.5%
 **Yearly returns:** {'year_-1_to_-0': 11.8, 'year_-2_to_-1': 12.7}  | Max drawdown 3Y -32% | RSI 47

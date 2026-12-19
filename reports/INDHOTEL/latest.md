@@ -1,8 +1,8 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 19 Dec 2026, 12:07 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 19 Dec 2026, 15:04 IST
 **Why it is on the watchlist:** Score 6.9: 3M +27%, 6M +33%, fundamentals +3, news +0
 
 ## Signal: **BUY**
-Score +4.5 (technical +3, fundamental +3, news -1 x1.5)  Confidence: low (no AI analysis)
+Score +6.0 (technical +3, fundamental +3, news +0 x1.5)  Confidence: low (no AI analysis)
 
 **Price:** Rs904.7  | 1M +1.7% | 3M +24.5% | 1Y +24.7% | 3Y +105.6%
 **Yearly returns:** {'year_-1_to_-0': 24.7, 'year_-2_to_-1': -12.8}  | Max drawdown 3Y -36% | RSI 54
@@ -14,7 +14,6 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Management:** Mr. Puneet  Chhatwal - MD, CEO & Executive Director; Mr. Ankur  Dalwani - Executive VP & CFO; Mr. Rajendra  Misra - Executive VP & General Counsel; Ms. Melisa  Alva - Senior VP, Compliance Officer & Company Secretary; Ms. Deepika  Rao - Executive Vice President of Select Service Business & Corporate Communications; Mr. Prabhat S. Verma - Chief People Officer
 **Valuation:** PE 58.254993 | P/B 9.440971 | ROE 0.16541 | D/E 22.018 | Analyst target 895.7586
 
-## New headlines this run (1)
-- [products] [IHCL launches news resort in Udaipur - Biginfo](https://news.google.com/rss/articles/CBMihAFBVV95cUxNdzY2dzh1S21HVDBCNWRScWVuazlzWEhINXFKUWVqNk14TTNPWVUzMHR6T01XcFI3M2VEeUNxaEtFcEY0WUdpanlwZWVEck92TnE5UHp4T2VzeUJ2U0pwNTc0Q0c2eHVqRFg0V0gxVTk1RnJNZzh1bGlRUVBMVXlOWEhUdUM?oc=5) - Biginfo
+## New headlines this run (0)
 
 _Automated research, not financial advice._

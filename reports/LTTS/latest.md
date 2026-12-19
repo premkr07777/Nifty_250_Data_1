@@ -1,12 +1,12 @@
-# L&T Technology Services Limited (LTTS) - 19 Dec 2026, 12:07 IST
+# L&T Technology Services Limited (LTTS) - 19 Dec 2026, 15:04 IST
 **Why it is on the watchlist:** Score 7.4: 3M +35%, 6M +32%, fundamentals +2, news +1
 
-## Signal: **HOLD**
-Score +1.5 (technical -3, fundamental +3, news +1 x1.5)  Confidence: low (no AI analysis)
+## Signal: **BUY**
+Score +5.0 (technical +3, fundamental +2, news +0 x1.5)  Confidence: low (no AI analysis)
 
-**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
-**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': -12.5}  | Max drawdown 3Y -46% | RSI nan
-**Trend:** price below 200-DMA; 52W range Rs3026-4621
+**Price:** Rs4525.2  | 1M +12.1% | 3M +36.8% | 1Y -1.4% | 3Y -9.1%
+**Yearly returns:** {'year_-1_to_-0': -1.4, 'year_-2_to_-1': -12.5}  | Max drawdown 3Y -46% | RSI 57
+**Trend:** price above 200-DMA; 52W range Rs3026-4621
 
 ## Company
 L&T Technology Services Limited operates as an engineering research and development services company in India, North America, Europe, and other international markets. The company operates through three segments: Mobility, Sustainability, and Tech. It provides digital engineering and consulting services such as artificial intelligence, cybersecurity, industry 4.0 consulting, product consulting, sustainability engineering, 5G, and smart solutions. It provides engineering services which include computer-aided engineering, computational fluid dynamics, CAx automation, DevOps, engineering and manufacturing analytics, lab services, product testing and validation, VLSI design, voice solutions, user experience, sustenance and maintenance, embedded systems, and cloud and software engineering. In addition, the company offers manufacturing engineering services, including operations support, supply chain solutions, digital factory and simulation, manufacturing automation, new product development, PLM on cloud, plant design, materials management, and sourcing and procurement services. Further, it delivers plant engineering services such as CAPEX project services, plant management, operational support, regulatory compliance, and procurement solutions. L&T Technology Services Limited serves industries including automotive, aerospace, rail transportation, commercial, recreational and off-highway vehicles, industrial products, process manufacturing, hi-tech, medical technology, public infrast
@@ -14,7 +14,6 @@ L&T Technology Services Limited operates as an engineering research and developm
 **Management:** Mr. Amit Pal Singh Chadha - CEO, MD & Whole Time Director; Mr. Rajeev Trilokinath Gupta - Chief Financial Officer & Executive Director; Mr. Prasad Vishnu Shanbhag - Company Secretary & Compliance Officer; Mr. Alind  Saxena - President of Strategic Initiatives & Growth Markets and Executive Director; Mr. Mritunjay Kumar Singh - Chief Operating Officer; Mr. Ashish  Khushu - Chief Technology Officer
 **Valuation:** PE 35.296886 | P/B 6.742462 | ROE 0.20207001 | D/E 7.863 | Analyst target 3903.258
 
-## New headlines this run (1)
-- [general] [L&T Technology Services receives request from LTMRHL for reclassification from promoter group - Business Upturn](https://news.google.com/rss/articles/CBMiygFBVV95cUxPV3ZoT2ktRzZmaW11Sl9pUEdUb1gtQVFTQXdzM3FIcVIzVVZhV3ZZWjFTTnJhXzllVFhDdkhZZjRXM0NtNFgwUEVfdEM3eGNuMUI3elAyZkpZQ3VVeU9hTnFEOVB6OTJYNkNPb2h0TVNVLWp5bkNmLVRyaFdQcDdTaHI1TnRTOVZwVmNNM0txbGhIblhMQnRRYlB0a1cwRnphdzkycTQweEZhSlFLVzVmcUMyX3gwMjJFZWROWU9nUFltQk5HWW1XNkRB?oc=5) - Business Upturn
+## New headlines this run (0)
 
 _Automated research, not financial advice._
