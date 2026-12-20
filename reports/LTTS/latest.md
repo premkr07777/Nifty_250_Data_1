@@ -1,4 +1,4 @@
-# L&T Technology Services Limited (LTTS) - 20 Dec 2026, 20:53 IST
+# L&T Technology Services Limited (LTTS) - 20 Dec 2026, 23:21 IST
 **Why it is on the watchlist:** Score 7.4: 3M +35%, 6M +32%, fundamentals +2, news +1
 
 ## Signal: **BUY**
@@ -14,6 +14,7 @@ L&T Technology Services Limited operates as an engineering research and developm
 **Management:** Mr. Amit Pal Singh Chadha - CEO, MD & Whole Time Director; Mr. Rajeev Trilokinath Gupta - Chief Financial Officer & Executive Director; Mr. Prasad Vishnu Shanbhag - Company Secretary & Compliance Officer; Mr. Alind  Saxena - President of Strategic Initiatives & Growth Markets and Executive Director; Mr. Mritunjay Kumar Singh - Chief Operating Officer; Mr. Ashish  Khushu - Chief Technology Officer
 **Valuation:** PE 35.296886 | P/B 6.742462 | ROE 0.20207001 | D/E 7.863 | Analyst target 3903.258
 
-## New headlines this run (0)
+## New headlines this run (1)
+- [general] [Hexaware Technologies Limited (HEXT.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MTEhYZnU1ZDItZEJXTTJoSmgwTm5fS3RaMUZhUnZpWUJDbUc5RlpSdEZoOUszQnhUbGNPWU9oenNPeXMtUXFkeXItTXlQaXcycjN4Tkl3?oc=5) - Yahoo! Finance Canada
 
 _Automated research, not financial advice._
