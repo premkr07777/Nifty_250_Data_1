@@ -1,4 +1,4 @@
-# Kalyan Jewellers India Limited (KALYANKJIL) - 19 Dec 2026, 23:14 IST
+# Kalyan Jewellers India Limited (KALYANKJIL) - 20 Dec 2026, 12:15 IST
 **Why it is on the watchlist:** Score 6.4: 3M +18%, 6M +85%, fundamentals +4, news -1
 
 ## Signal: **BUY**
@@ -14,6 +14,7 @@ Kalyan Jewellers India Limited, together with its subsidiaries, engages in the m
 **Management:** Mr. Sanjay  Raghuraman - Chief Executive Officer; Mr. Seetharama Iyer Thrikur Kalyanaraman - Founder, MD & Executive Director; Mr. V.  Swaminathan - Chief Financial Officer; Mr. Jishnu  Retnavilasam Gopinathan Nair - Company Secretary & Compliance Officer; Mr. Ramesh Trikkur Kalyanaraman - Whole-Time Director; Mr. Seetharam Trikkur Kalyanaraman - Whole-Time Director
 **Valuation:** PE 45.6478 | P/B 11.279644 | ROE 0.26738 | D/E 92.305 | Analyst target 827.7
 
-## New headlines this run (0)
+## New headlines this run (1)
+- [results] [Kalyan Jewellers India Limited Announces Cessation of T. S. Anantharaman as Non-Executive Independent Director, Effective December 14, 2026 - www.marketscreener.com](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYndVOVJEeG1fU040QlBnMnEzMkhfZC1TUFd3akx2ZjRsSVNwRE95VHBaZXFObTBWNWNNY3ZoRzY5cm1WZjNzOXYxQTA3ckxReHlhMUNNQzZDazNHbThHNEdFTjVQZVpVWm96cXFKemZVckxUcHdSZnVKNGY5YkhLUGZXMDJnWVFRQzlYTGR3VjFJQ2RvLWVYQXBYWTlmalVrR3BGYjZHakU0LVlQRFNnS21WcFU2ZXBiMkx0UDFQTV9QdGRBZXlFUU9oOU1OTVhINmp6djdwZlp4YnpvWnBfWi1scEZudw?oc=5) - www.marketscreener.com
 
 _Automated research, not financial advice._
