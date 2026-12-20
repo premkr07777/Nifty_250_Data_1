@@ -1,4 +1,4 @@
-# Uno Minda Limited (UNOMINDA) - 20 Dec 2026, 12:15 IST
+# Uno Minda Limited (UNOMINDA) - 20 Dec 2026, 15:11 IST
 **Why it is on the watchlist:** Score 6.8: 3M +21%, 6M +29%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,7 +14,6 @@ Uno Minda Limited, together with its subsidiaries, manufactures and supplies aut
 **Management:** Mr. Ravi  Mehra ACS, FCA - MD & Whole Time Director; Mr. Sunil  Bohra C.A. - Group Chief Financial Officer; Mr. Amit Kumar Jain - Group Chief Technology Officer & CEO - 4W EV; Mr. Parna  Ghosh - Group Chief Information Officer & Data Protection Officer; Ankur  Modi - Head of Treasury, Investor Relations & Corporate Communications; Mr. Tarun Kumar Srivastava - Compliance Officer & Company Secretary
 **Valuation:** PE 60.36826 | P/B 10.685435 | ROE 0.19396 | D/E 37.171 | Analyst target 1436.8948
 
-## New headlines this run (1)
-- [deals] [Sensex, Nifty Reverse Early Gains, Despite India-US Trade Deal Optimism as Retail Inflation Breaches RBI's 6% Threshold - Moneylife](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOYjFsd3JXZXFnRVhWMFhoOWtsRFUyNllWdHlvZUpJNzRJV2ZoVUpyRDgtMW5hM3VaUHhadWlrdFhsS3JEWDRQdkN3LW1kUG1LQW40U0p4VDZLVTFBUmJ1QTFwQU1yQmJFeHV2em1LSjlHSXhFeVNTWTZmcE5TZDR4ZWNxampoWVR4UERITk1pMGFzS1RSVGFWTnhhS0VFMXdsaGFMYmhXa1FqazlRaFZqQmo4VUZmOE5yZExkU0E5X0hVWTRJWDc3dHFJRVlvam9vcGFwbVBoX0owV2ZDYm9TYVFmVnFpSnRJcXpTdFM0cDMtUGJsQzFjWEVxenNxQQ?oc=5) - Moneylife
+## New headlines this run (0)
 
 _Automated research, not financial advice._

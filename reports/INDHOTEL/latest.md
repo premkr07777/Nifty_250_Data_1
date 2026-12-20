@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 20 Dec 2026, 12:15 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 20 Dec 2026, 15:11 IST
 **Why it is on the watchlist:** Score 6.9: 3M +27%, 6M +33%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -15,6 +15,6 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Valuation:** PE 58.254993 | P/B 9.440971 | ROE 0.16541 | D/E 22.018 | Analyst target 895.7586
 
 ## New headlines this run (1)
-- [general] [Inside Palitana: How the world’s only vegetarian city embraces non-violence - The Week](https://news.google.com/rss/articles/CBMixAFBVV95cUxNcXdKeVYtU2FPWTM5UkxIV3lqZmVfNmNzVWlyeWF4RUR1UmFGa1FsTlNXRl9rTUFFTW5YOG04Ym9BTF8wdjJNR3FHai1xWXBtb05nb0FMaUl2a1pqQWRvOFdpUU5rX09iQzdJLWZ6VjJLXzVrZXRaQTg4U25SS0dMb3U3b01SdFpBNWRLN21xby1tRTRNbUNmTnlnaDJ6WThDOElqbVBJZGVvekluNWRSQzY3T1ZGQllEM1lydmRwZmR0elBm0gHWAUFVX3lxTFBKRVJiRU11NTl3UHByajRhNkxzM195bTUzZjB4OUR4WndlTzBFdGVhMF92YUhMNU9xa2RSaGQwLWRUV2hKQS16Q05BU3BURTRSQXFuUnE4eWdsY0RRcEtKM2JLWk5TM1BnU0g3a29PaHdOMEZETkR4UUMwZnFTM0FleERhdnZZOEFGazh3M0xyb3U4eDF3eXEyWXNmemNuOGNqRG1KaUdCaXJGZUx1OVIwaml4R1hzdHdCR1cyLW5PWEFGaWg2X1QzZEc3WW10LWVoSXM3bmc?oc=5) - The Week
+- [general] [IHCL Signs New Ginger Hotel in Visakhapatnam - https://safariindia.com/](https://news.google.com/rss/articles/CBMieEFVX3lxTFBVbUt3QlZpR1VpcVBnaFBkYWE2U0FqVnhlSE9Na0RxNmJIU0dnbjJPRGJLZlA0ZHlsT1BTSW41ZU5kRTZoWURXQlFqYnMtM29jZHNYLWs0ZXhNOVFILXdYYU1GeW9WRUF2bDViNnRwcVFvUVAzUFRpbA?oc=5) - https://safariindia.com/
 
 _Automated research, not financial advice._
