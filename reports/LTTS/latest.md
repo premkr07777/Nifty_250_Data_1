@@ -1,4 +1,4 @@
-# L&T Technology Services Limited (LTTS) - 20 Dec 2026, 15:11 IST
+# L&T Technology Services Limited (LTTS) - 20 Dec 2026, 19:06 IST
 **Why it is on the watchlist:** Score 7.4: 3M +35%, 6M +32%, fundamentals +2, news +1
 
 ## Signal: **BUY**
