@@ -1,4 +1,4 @@
-# DLF Limited (DLF) - 20 Dec 2026, 19:06 IST
+# DLF Limited (DLF) - 20 Dec 2026, 20:53 IST
 **Why it is on the watchlist:** Score 5.9: 3M +26%, 6M +34%, fundamentals +2, news +0
 
 ## Signal: **BUY**
@@ -14,7 +14,6 @@ DLF Limited, together with its subsidiaries, engages in the business of coloniza
 **Management:** Mr. Rajiv  Singh - Executive Chairman of the Board; Mr. Devinder  Singh - MD, CEO & Whole Time Director; Mr. Ashok Kumar Tyagi - MD, CEO & Whole-Time Director; Mr. Badal  Bagri - Group Chief Financial Officer; Mr. Ram Prakash Punjani - Company Secretary & Compliance Officer; Ms. Savitri  Devi Singh - Non-Executive & Non-Independent Director
 **Valuation:** PE 43.004337 | P/B 4.311845 | ROE 0.10311 | D/E 0.69 | Analyst target 819.4783
 
-## New headlines this run (1)
-- [deals] [DLF Share Price - Upstox](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WQ3ppTEgzekh6ZnRSak5PMzRRek0tenlxTGlyUG1kOW9NV3ZHRUxEbU9nU3pzTlNfLUUxb2tzQUVxT01ndnZraDhtbjgySm8zZE1RRkpISUxQOXpja040?oc=5) - Upstox
+## New headlines this run (0)
 
 _Automated research, not financial advice._

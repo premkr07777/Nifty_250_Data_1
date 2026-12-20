@@ -1,8 +1,8 @@
-# Uno Minda Limited (UNOMINDA) - 20 Dec 2026, 19:06 IST
+# Uno Minda Limited (UNOMINDA) - 20 Dec 2026, 20:53 IST
 **Why it is on the watchlist:** Score 6.8: 3M +21%, 6M +29%, fundamentals +3, news +0
 
 ## Signal: **BUY**
-Score +6.0 (technical +3, fundamental +3, news +0 x1.5)  Confidence: low (no AI analysis)
+Score +7.5 (technical +3, fundamental +3, news +1 x1.5)  Confidence: low (no AI analysis)
 
 **Price:** Rs1377.0  | 1M -0.6% | 3M +14.3% | 1Y +11.8% | 3Y +108.5%
 **Yearly returns:** {'year_-1_to_-0': 11.8, 'year_-2_to_-1': 12.7}  | Max drawdown 3Y -32% | RSI 47
@@ -14,7 +14,6 @@ Uno Minda Limited, together with its subsidiaries, manufactures and supplies aut
 **Management:** Mr. Ravi  Mehra ACS, FCA - MD & Whole Time Director; Mr. Sunil  Bohra C.A. - Group Chief Financial Officer; Mr. Amit Kumar Jain - Group Chief Technology Officer & CEO - 4W EV; Mr. Parna  Ghosh - Group Chief Information Officer & Data Protection Officer; Ankur  Modi - Head of Treasury, Investor Relations & Corporate Communications; Mr. Tarun Kumar Srivastava - Compliance Officer & Company Secretary
 **Valuation:** PE 60.36826 | P/B 10.685435 | ROE 0.19396 | D/E 37.171 | Analyst target 1436.8948
 
-## New headlines this run (1)
-- [deals] [UNO MINDA LIMITED Option Chain - Live UNO MINDA LIMITED Option Chain Data, OI & Price - Upstox](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGa21GODM4UUdwZFpLeGQ1Sl83ZnU3bTBSbnUxRnZZSjAtZjVTZzExOGViS2FSVmFwUmx1X0R3dUgzTGV6ekw0eFZxeDhqTEt2T2Y5SjcyT1FxUjB4TkRz?oc=5) - Upstox
+## New headlines this run (0)
 
 _Automated research, not financial advice._
