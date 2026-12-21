@@ -1,4 +1,4 @@
-# DLF Limited (DLF) - 22 Dec 2026, 00:48 IST
+# DLF Limited (DLF) - 22 Dec 2026, 03:15 IST
 **Why it is on the watchlist:** Score 5.9: 3M +26%, 6M +34%, fundamentals +2, news +0
 
 ## Signal: **HOLD**
