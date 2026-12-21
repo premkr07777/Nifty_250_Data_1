@@ -24,3 +24,4 @@ time_ist,price,signal,action,score,tech,fund,news,new_headlines
 2026-12-21T13:01+05:30,785.6,BUY,BUY,5.0,3,2,0,0
 2026-12-21T16:34+05:30,791.1,BUY,BUY,5.0,3,2,0,1
 2026-12-21T22:30+05:30,791.1,BUY,BUY,5.0,3,2,0,0
+2026-12-22T00:48+05:30,,HOLD,HOLD,-1.0,-3,2,0,0
