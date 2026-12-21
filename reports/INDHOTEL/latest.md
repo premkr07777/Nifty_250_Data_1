@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 21 Dec 2026, 16:34 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 21 Dec 2026, 22:30 IST
 **Why it is on the watchlist:** Score 6.9: 3M +27%, 6M +33%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -15,8 +15,8 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Valuation:** PE 57.685123 | P/B 9.348618 | ROE 0.16541 | D/E 22.018 | Analyst target 895.7586
 
 ## New headlines this run (3)
-- [general] [Indian Hotels declares ₹3.25 dividend at 125th AGM - scanx.trade](https://news.google.com/rss/articles/CBMitgFBVV95cUxNeExmUmtWcUNuX2FXdk9Ja1lqMWJoVHdHNmI2RmVhMkctUklpTlRQSzAwOC1SSlN1N213MXFNQ0pUcWNYak1odllfTDBNdWVZcmh2aUdBc0dHUzdPR2Z6cTNxdThsbnBGVVZSRVg1X1BTcl9xbnVTaHB2MjJWU0FrZkdub2M5UnFEUl94Q0NhS1FHVUxEZVlJRUpPYmQ1WnFxRlVvQnZUalVGdEJkVUhuV296cTVEUQ?oc=5) - scanx.trade
-- [general] [Krishna GVK Hotels Q2 net profit falls to ₹26.6 crore on margin dip - scanx.trade](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZm5yV3pCbHdCRnNTRXViSTREOXBjb3pxc095dTQyNXJPZHF4TmF1cmpMYWxkSWNiWGpLRE9ZZ0c2cHFzTS1CcjRySDVPNTZEN2pPdFI4bVlPbTc4ZzhrUkxUdlZ4ZHRFaUs4bC1RazhZOThva0ZJdGliVzU0NnlzdGxOUkhUWFRUSjlXWUNKSVBLSWlCTk5BUVVBYXVUZmhnTHB0WHh3STJVTWl6ZzU2bVpRS2M?oc=5) - scanx.trade
-- [deals] [Indian Hotels recommends ₹3.25 dividend, sets AGM on June 30 - scanx.trade](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYnFtNEpNUUZLeGFabE54MDR5NjVMaE9CX05NeHpGTnBhU1Rhb3l6VzVJaVhLTkFoMmFJbU0zS3ZrdXlSV3JXRVZxQjV3d2hMZmswMjFlQXlrd00wTzdGeE5UUHNqUDF5TUNzXzdUYU9ZZzlSQ2pFNEpWWDU2TUxWU2ZlRTA4VE9Pd3VCUkVaZ1otZzNDSE9DSUxGSmtvUUU3ZGx0a1ZaTkxDcXpzcWVKWVZHcExiSVMzWmVJ?oc=5) - scanx.trade
+- [general] [InterContinental Chennai Mahabalipuram Resort welcomes Nelson Sumit Gomes as director of marketing - ET HospitalityWorld](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRVlaclk0dXZla09YczU2RC0yQV8zODBKbjBuZHdrUGZfQk9HMHNQd0llWHJzLUZXXzhTU2c1WVd5WW43TU5VS1ZaRXRJaXRwQUtVY21KZ3dCd3NlUGJmSGlRNWJTVEt2aTl2dUc2TFNtQWNNX2M2V0NyNDAxbWZqVGhxRTNhMU53RTR6MUdwUW8tdGppX2NYNUkzT0Q4YWtlTHdsNHdBSUFERHJZZ2NWWHNuZ3dGWHhTT0hYT1R6LThGaklHZVNaVXZ0ZUJHRkdka0dQcXNOLTlpb2ctMjRoNVNUaTFEeGt3bUxsZDZXbUJZUG9melVycGdhSnB3Z9IBgwJBVV95cUxOTDR6OUI4MkVlV1JfUjlkeG81QXJyU2ZvTFFEanJXalZmcWpXa20ySzB2UVdUS0Vja3lZRTM1VWFRTGtZWUJQaEduYm1JTk5ERUhLUF94OC15SFdSYWxvNlc5TU4wZldReEZpa3BFNi13NzNvUVQ4akQ1aWhJNW02RTY0V1c4QklHWkNBN0QwcHNVRS1BWlVucUZON0tULWJwMmFGek10OXczejA2ZVJ5RnJtVjAtZnE0QUV2WDlOSFJfNWZRVkZveTdlQVA0MnBUSWVTclFBa3lQc3VET0dPOTh5U2g0YmtyeUduUVpiZVV5bUhlVmpYTzMxcDFSMFlEN1B3?oc=5) - ET HospitalityWorld
+- [deals] [Indian Hotels (NSEI:INDHOTEL) - Stock Analysis - Simply Wall St](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMnhLQ1B3YmE1S0kxajFrSUZKYmpZOGNuV1VGa2tUb3FCUnhHODRsOVVGeEZmelVfZXJ6UGJ1U2MyS25HSTRaX0tBS0NLQTU5NkQ3V21EWHROanpDTHd0WEo1ckpNNXh1UmhIajVRdmlmdDB5V09zQzZacVpBNHhVbWVEOV96QXJtOF9j?oc=5) - Simply Wall St
+- [results] [The Indian Hotels Company Limited (INDHOTEL.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6b0lmM2xlMmhfdS0zMXhxYld6enMwZ2JkeGhlTHI3cUpWVmt6NGQxcjM3MkFuVTl2WWpyckl6cm9TLTVWdHprN2I0SDlHd292czZwbFgyTEpxTG8?oc=5) - Yahoo! Finance Canada
 
 _Automated research, not financial advice._

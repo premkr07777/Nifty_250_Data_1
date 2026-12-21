@@ -1,4 +1,4 @@
-# Uno Minda Limited (UNOMINDA) - 21 Dec 2026, 16:34 IST
+# Uno Minda Limited (UNOMINDA) - 21 Dec 2026, 22:30 IST
 **Why it is on the watchlist:** Score 6.8: 3M +21%, 6M +29%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,7 +14,8 @@ Uno Minda Limited, together with its subsidiaries, manufactures and supplies aut
 **Management:** Mr. Ravi  Mehra ACS, FCA - MD & Whole Time Director; Mr. Sunil  Bohra C.A. - Group Chief Financial Officer; Mr. Amit Kumar Jain - Group Chief Technology Officer & CEO - 4W EV; Mr. Parna  Ghosh - Group Chief Information Officer & Data Protection Officer; Ankur  Modi - Head of Treasury, Investor Relations & Corporate Communications; Mr. Tarun Kumar Srivastava - Compliance Officer & Company Secretary
 **Valuation:** PE 58.71109 | P/B 10.392109 | ROE 0.19396 | D/E 37.171 | Analyst target 1436.8948
 
-## New headlines this run (1)
-- [deals] [IPO Review: Ujin Pharma Limited - Moneylife](https://news.google.com/rss/articles/CBMif0FVX3lxTE9memxSTHZmQ3dzZmxtSlVrcXlKN0V4eGRpZHZBX0wzYkhrTGFTRUxsa0tfejF3TnNlNDBYZkZhSUJhWWxBOTRma2VYZ2ZKQ2l3dTVHNHNmZzBKb0lHdF9XWTN3YzkzdW93MFB3eHB6VFR2UEJSRXR5RGthRW5ZdWs?oc=5) - Moneylife
+## New headlines this run (2)
+- [products] [Piccadily Agro Industries (NSEI:PICCADIL) - Stock Analysis - Simply Wall St](https://news.google.com/rss/articles/CBMioAFBVV95cUxPYThFaHlfMjcxdmU1ajVRWEtVU1JtT3RFMUtiMXZidE13QmEzOFRFME16VTdLMms4LXI2UTVWUXRneEJLOWdEOXU1WTF1cTVIS2JlQ2d6T2Fmc1NkU1gyNERpd1lpcW1oX0k0Ui12YWtaU1A0MFlBMXZCUFVPZWxCRjNHY2RhaTgxNENvT21DTEJGRm14ZW1ndUFsMjk5cWJu?oc=5) - Simply Wall St
+- [results] [Lloyds Metals and Energy Limited (LLOYDSME.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tNnIxWTBWLXBWcWZVRGJVSlY5T2R1Y1pDTTMyRmx5cTZaandDWEpUeGI0cnl3dmtQOEJlOGgwYTJfU2JJNS01QmZ0U3Jub29sM2JQRGJyTW9adWM?oc=5) - Yahoo! Finance Canada
 
 _Automated research, not financial advice._
