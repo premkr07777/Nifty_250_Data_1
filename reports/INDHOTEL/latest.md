@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 22 Dec 2026, 16:09 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 22 Dec 2026, 20:40 IST
 **Why it is on the watchlist:** Score 6.9: 3M +27%, 6M +33%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -15,6 +15,6 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Valuation:** PE 57.247265 | P/B 9.277657 | ROE 0.16541 | D/E 22.018 | Analyst target 900.069
 
 ## New headlines this run (1)
-- [general] [Taj Vivanta Hotel Near Vizag Airport Opens Dec 23 - https://vizagtvupdates.in/](https://news.google.com/rss/articles/CBMidEFVX3lxTE83Z2J2cDZvS21paUIwSW04RzFvT05tTkNJbW5JVzhheEZBNmJLTUZHQWxVbGlyc3FwZHh6N25NdE5LX2EyLV8xcVlKTHVxOGh4d2NYLURTdjk0cGVpaWgxcHRnRDU1dmNVQ2RxdzJHa3JDUVV5?oc=5) - https://vizagtvupdates.in/
+- [general] [IHCL Signs a Gateway Hotel in Vellore, Tamil Nadu - Hospitality Net](https://news.google.com/rss/articles/CBMiowFBVV95cUxNYkE4REZ4Mi1sdnNzTWpCeGROSWVuT2tDbktndEdGSGFaQXkxdXNQTGlKUGozSDUtNzNiQU03MGFKaFhiUGQzLXd0UkJ3RU95Ylc1a28zRXpLdVJ6T3dFV3h4VlhuZXNkeVp2dUpnR1pxWi10YWRfeWRUUDlRN3pMa2JMdFFYeWdvbFdRVUJYTnZVVUVIdU1MRF9MdmRpRDNLMnlN?oc=5) - Hospitality Net
 
 _Automated research, not financial advice._

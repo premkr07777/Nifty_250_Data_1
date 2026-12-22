@@ -1,8 +1,8 @@
-# L&T Technology Services Limited (LTTS) - 22 Dec 2026, 16:09 IST
+# L&T Technology Services Limited (LTTS) - 22 Dec 2026, 20:40 IST
 **Why it is on the watchlist:** Score 7.4: 3M +35%, 6M +32%, fundamentals +2, news +1
 
 ## Signal: **BUY**
-Score +5.0 (technical +3, fundamental +2, news +0 x1.5)  Confidence: low (no AI analysis)
+Score +6.5 (technical +3, fundamental +2, news +1 x1.5)  Confidence: low (no AI analysis)
 
 **Price:** Rs4709.8  | 1M +11.5% | 3M +43.1% | 1Y +3.8% | 3Y -5.8%
 **Yearly returns:** {'year_-1_to_-0': 3.8, 'year_-2_to_-1': -11.8}  | Max drawdown 3Y -46% | RSI 70
