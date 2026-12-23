@@ -1,4 +1,4 @@
-# Uno Minda Limited (UNOMINDA) - 23 Dec 2026, 16:12 IST
+# Uno Minda Limited (UNOMINDA) - 23 Dec 2026, 20:30 IST
 **Why it is on the watchlist:** Score 6.8: 3M +21%, 6M +29%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,6 +14,8 @@ Uno Minda Limited, together with its subsidiaries, manufactures and supplies aut
 **Management:** Mr. Ravi  Mehra ACS, FCA - MD & Whole Time Director; Mr. Sunil  Bohra C.A. - Group Chief Financial Officer; Mr. Amit Kumar Jain - Group Chief Technology Officer & CEO - 4W EV; Mr. Parna  Ghosh - Group Chief Information Officer & Data Protection Officer; Ankur  Modi - Head of Treasury, Investor Relations & Corporate Communications; Mr. Tarun Kumar Srivastava - Compliance Officer & Company Secretary
 **Valuation:** PE 58.79877 | P/B 10.407629 | ROE 0.19396 | D/E 37.171 | Analyst target 1436.8948
 
-## New headlines this run (0)
+## New headlines this run (2)
+- [general] [Uno Minda Issues ₹100 Crore Unsecured Commercial Papers At 7.95% Interest - Sahi](https://news.google.com/rss/articles/CBMingFBVV95cUxQQ3lrQkRIaVpSX09nMjJnb0pRWGRwYm12bEtzV0ZCOHd1MjZ5Zm1TUVYwVmw4T0taNGJ6LXdHaW1CRncyalEwd2pRNHJpcy1KcWd6M3MtNUY1US1uekM5c240QUZjelJzOXBucWFOU1lhWmhkRXdlczlxNG8xQU4tc2cxRlczS2RpSjVMYjNDVi14bk04cGhyeXExYWU2UQ?oc=5) - Sahi
+- [general] [Uno Minda issues commercial papers worth INR 100 crore - Business Upturn](https://news.google.com/rss/articles/CBMilgFBVV95cUxNcUMwQVlWN0VyaGVEU3B6TndyNF9XM2k3cWFRNDY5STVCMzZFSnRpX1k4YWphWTYxb1dHeThTYzQ3SEwxM0lKeFQ1RXp4LVV1bWUtS2lGd2xSd0RyeS1zZE16eGUtY0NSNExqVnBGT25NRFp5SnMzUjEyS0JrMHE1WEVCTVpaUlEyV2czWFBGWWt6RHA5OHc?oc=5) - Business Upturn
 
 _Automated research, not financial advice._

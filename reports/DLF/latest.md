@@ -1,4 +1,4 @@
-# DLF Limited (DLF) - 23 Dec 2026, 16:12 IST
+# DLF Limited (DLF) - 23 Dec 2026, 20:30 IST
 **Why it is on the watchlist:** Score 5.9: 3M +26%, 6M +34%, fundamentals +2, news +0
 
 ## Signal: **BUY**
@@ -14,7 +14,6 @@ DLF Limited, together with its subsidiaries, engages in the business of coloniza
 **Management:** Mr. Rajiv  Singh - Executive Chairman of the Board; Mr. Devinder  Singh - MD, CEO & Whole Time Director; Mr. Ashok Kumar Tyagi - MD, CEO & Whole-Time Director; Mr. Badal  Bagri - Group Chief Financial Officer; Mr. Ram Prakash Punjani - Company Secretary & Compliance Officer; Ms. Savitri  Devi Singh - Non-Executive & Non-Independent Director
 **Valuation:** PE 42.819954 | P/B 4.2933574 | ROE 0.10311 | D/E 0.69 | Analyst target 819.4783
 
-## New headlines this run (1)
-- [general] [Birla Estates Appoints Amit Srivastava As National Sales Head - Realty Plus Magazine](https://news.google.com/rss/articles/CBMiswFBVV95cUxNRDJad1Ezd2ZjY1EyZGdKVVFTbWtpMEZpeE8tN29zd2M1LUJ5UndHT3VjNXlLdHgxZVJVZDNIR0hIdlpfRFIzNU5NZy1mbTE2cFBTQ1VEQ2VLMUZVUkhvMWlCQ1FrRDRuUGFuYXRrMG1RMGYxQkhzRVhvdEI2Tl9Ya2ZGYVVIdTRYUS1oTTBkemdUN1EwQThIeldQelNfZzJhZk41U0c0WW9NTG45cnE0MGZCMA?oc=5) - Realty Plus Magazine
+## New headlines this run (0)
 
 _Automated research, not financial advice._
