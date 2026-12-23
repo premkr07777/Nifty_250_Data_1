@@ -1,11 +1,11 @@
-# Summary - 23 Dec 2026, 13:00 IST
+# Summary - 23 Dec 2026, 16:12 IST
 
 Ranked best -> weakest:
 
 | symbol     |   price | signal   | action   |   score |   new |
 |:-----------|--------:|:---------|:---------|--------:|------:|
-| KALYANKJIL |  717.35 | BUY      | BUY      |     7   |     2 |
-| LTTS       | 4753.4  | BUY      | BUY      |     6.5 |     2 |
-| INDHOTEL   |  883.7  | BUY      | BUY      |     6   |     0 |
-| UNOMINDA   | 1338.2  | BUY      | BUY      |     6   |     1 |
-| DLF        |  784.55 | BUY      | BUY      |     5   |     0 |
+| KALYANKJIL |   715.9 | BUY      | BUY      |     7   |     0 |
+| LTTS       |  4694.1 | BUY      | BUY      |     6.5 |     0 |
+| INDHOTEL   |   885   | BUY      | BUY      |     6   |     5 |
+| UNOMINDA   |  1341.2 | BUY      | BUY      |     6   |     0 |
+| DLF        |   789.6 | BUY      | BUY      |     5   |     1 |
