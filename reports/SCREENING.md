@@ -1,25 +1,25 @@
-# Nifty 250 screening - 17 Dec 2026 01:04 IST
+# Nifty 250 screening - 24 Dec 2026 01:09 IST
 
 ## Selected for tracking
-- **LTTS**: Score 7.4: 3M +35%, 6M +32%, fundamentals +2, news +1
-- **INDHOTEL**: Score 6.9: 3M +27%, 6M +33%, fundamentals +3, news +0
-- **UNOMINDA**: Score 6.8: 3M +21%, 6M +29%, fundamentals +3, news +0
-- **KALYANKJIL**: Score 6.4: 3M +18%, 6M +85%, fundamentals +4, news -1
-- **DLF**: Score 5.9: 3M +26%, 6M +34%, fundamentals +2, news +0
+- **BOSCHLTD**: Score 9.8: 3M +15%, 6M +37%, fundamentals +3, news +2
+- **HAL**: Score 8.3: 3M +19%, 6M +28%, fundamentals +3, news +1
+- **KALYANKJIL**: Score 7.9: 3M +21%, 6M +85%, fundamentals +4, news +0
+- **GROWW**: Score 6.8: 3M +24%, 6M +19%, fundamentals +3, news +0
+- **INDHOTEL**: Score 6.8: 3M +19%, 6M +22%, fundamentals +3, news +0
 
 ## Top 12 shortlist
 
 | Symbol | Sector | 3M % | 6M % | Fund | News | Score |
 |---|---|---|---|---|---|---|
-| KALYANKJIL | Consumer Durables | +18 | +85 | +4 | -1 | 6.4 |
-| TECHM | Information Technology | +25 | +39 | +3 | -1 | 5.4 |
-| INDHOTEL | Consumer Services | +27 | +33 | +3 | +0 | 6.9 |
-| MCX | Financial Services | +21 | +37 | +3 | -1 | 5.4 |
-| UNOMINDA | Automobile and Auto Components | +21 | +29 | +3 | +0 | 6.8 |
-| MARICO | Fast Moving Consumer Goods | +19 | +18 | +3 | -1 | 5.2 |
-| HCLTECH | Information Technology | +28 | +39 | +2 | -1 | 4.4 |
-| COFORGE | Information Technology | +24 | +63 | +2 | -2 | 2.9 |
-| LTTS | Information Technology | +35 | +32 | +2 | +1 | 7.4 |
-| DLF | Realty | +26 | +34 | +2 | +0 | 5.9 |
-| ITCHOTELS | Consumer Services | +31 | +27 | +2 | -1 | 4.4 |
-| ICICIBANK | Financial Services | +21 | +27 | +2 | -2 | 2.8 |
+| KALYANKJIL | Consumer Durables | +21 | +85 | +4 | +0 | 7.9 |
+| MCX | Financial Services | +25 | +40 | +3 | -1 | 5.4 |
+| TECHM | Information Technology | +23 | +37 | +3 | -1 | 5.4 |
+| ICICIBANK | Financial Services | +20 | +21 | +3 | -2 | 3.8 |
+| HAL | Capital Goods | +19 | +28 | +3 | +1 | 8.3 |
+| BOSCHLTD | Automobile and Auto Components | +15 | +37 | +3 | +2 | 9.8 |
+| GROWW | Financial Services | +24 | +19 | +3 | +0 | 6.8 |
+| PETRONET | Oil Gas & Consumable Fuels | +20 | +20 | +3 | +0 | 6.8 |
+| INDHOTEL | Consumer Services | +19 | +22 | +3 | +0 | 6.8 |
+| TCS | Information Technology | +20 | +20 | +3 | +0 | 6.8 |
+| ITCHOTELS | Consumer Services | +26 | +11 | +3 | -1 | 5.3 |
+| ANTHEM | Healthcare | +14 | +36 | +3 | +0 | 6.8 |

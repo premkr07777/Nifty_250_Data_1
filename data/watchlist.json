@@ -1,26 +1,26 @@
 {
- "selected_on": "2026-12-17",
+ "selected_on": "2026-12-24",
  "pinned": [],
  "picks": [
   {
-   "symbol": "LTTS",
-   "reason": "Score 7.4: 3M +35%, 6M +32%, fundamentals +2, news +1"
+   "symbol": "BOSCHLTD",
+   "reason": "Score 9.8: 3M +15%, 6M +37%, fundamentals +3, news +2"
   },
   {
-   "symbol": "INDHOTEL",
-   "reason": "Score 6.9: 3M +27%, 6M +33%, fundamentals +3, news +0"
-  },
-  {
-   "symbol": "UNOMINDA",
-   "reason": "Score 6.8: 3M +21%, 6M +29%, fundamentals +3, news +0"
+   "symbol": "HAL",
+   "reason": "Score 8.3: 3M +19%, 6M +28%, fundamentals +3, news +1"
   },
   {
    "symbol": "KALYANKJIL",
-   "reason": "Score 6.4: 3M +18%, 6M +85%, fundamentals +4, news -1"
+   "reason": "Score 7.9: 3M +21%, 6M +85%, fundamentals +4, news +0"
   },
   {
-   "symbol": "DLF",
-   "reason": "Score 5.9: 3M +26%, 6M +34%, fundamentals +2, news +0"
+   "symbol": "GROWW",
+   "reason": "Score 6.8: 3M +24%, 6M +19%, fundamentals +3, news +0"
+  },
+  {
+   "symbol": "INDHOTEL",
+   "reason": "Score 6.8: 3M +19%, 6M +22%, fundamentals +3, news +0"
   }
  ]
 }
