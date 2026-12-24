@@ -1,12 +1,12 @@
-# Hindustan Aeronautics Limited (HAL) - 24 Dec 2026, 22:13 IST
+# Hindustan Aeronautics Limited (HAL) - 25 Dec 2026, 01:06 IST
 **Why it is on the watchlist:** Score 8.3: 3M +19%, 6M +28%, fundamentals +3, news +1
 
 ## Signal: **BUY**
-Score +9.0 (technical +3, fundamental +3, news +2 x1.5)  Confidence: low (no AI analysis)
+Score +3.0 (technical -3, fundamental +3, news +2 x1.5)  Confidence: low (no AI analysis)
 
-**Price:** Rs5678.0  | 1M +15.7% | 3M +17.4% | 1Y +35.7% | 3Y +108.5%
-**Yearly returns:** {'year_-1_to_-0': 35.7, 'year_-2_to_-1': -7.6}  | Max drawdown 3Y -45% | RSI 66
-**Trend:** price above 200-DMA; 52W range Rs3480-5762
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': -7.6}  | Max drawdown 3Y -45% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs3480-5762
 
 ## Company
 Hindustan Aeronautics Limited engages in the design, development, manufacture, repair, overhaul, upgrade, and servicing of aircraft, helicopters, aero-engines, avionics, accessories, and aerospace structures in India and internationally. It serves national and international defense customers, as well as civil customers. Hindustan Aeronautics Limited was incorporated in 1963 and is based in Bengaluru, India.
@@ -15,6 +15,6 @@ Hindustan Aeronautics Limited engages in the design, development, manufacture, r
 **Valuation:** PE 39.606586 | P/B 8.631396 | ROE 0.23639 | D/E 0.023 | Analyst target 5835.769
 
 ## New headlines this run (1)
-- [management_regulatory] [PDAS 2026: Chennai to Host Peninsula Defence and Aerospace Summit on November 20 - 21 - LiveChennai](https://news.google.com/rss/articles/CBMic0FVX3lxTE9TanhFWDRja1FmazNsdmhoRFFUZTRxdnphQWg3TnhMdEpXOXVCUVdhNW40anhPZWxQQTNHWGFxaDRZQzRINDl3YWIwaU0tNk90VWZoa3M2bk5CRVFYLWRYT0hPNEtWYnFaUFFJUHVzSDJKVG8?oc=5) - LiveChennai
+- [deals] [India's $35 Billion Rafale Deal Nears Signing; Hyderabad Tipped for Final Assembly Line - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFAwM1ZjVGZKbTJJZFdEVm80QmpDQlliSk1ZM3FLODhuejcxeXFNOWx2MGhnNzJrZF9FZFdnSUlMZFVYUC1yQkhXeXNWYlFNd2tsN2dhRUlENEh6OTBtNTEtaWJ0T1dyN2RGcjRuOGJmWm95VGJCMGc?oc=5) - BigGo Finance
 
 _Automated research, not financial advice._
