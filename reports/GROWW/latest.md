@@ -1,4 +1,4 @@
-# Billionbrains Garage Ventures Limited (GROWW) - 24 Dec 2026, 16:20 IST
+# Billionbrains Garage Ventures Limited (GROWW) - 24 Dec 2026, 20:28 IST
 **Why it is on the watchlist:** Score 6.8: 3M +24%, 6M +19%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -15,6 +15,6 @@ Billionbrains Garage Ventures Limited develops a direct-to-customer digital inve
 **Valuation:** PE 56.03271 | P/B 12.857602 | ROE 0.28331 | D/E 0.661 | Analyst target 238.33333
 
 ## New headlines this run (1)
-- [results] [HIVE Digital Technologies Ltd (YO0.HA) company profile and facts - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sdC01eEZSdUVIZElycjg5alVDYk1hVHRWdEhsWUlPeEpLUE9qb19MSWR2WnNXaldXcDBlcEt3QTEtcm1yMXptOFFoVXNlS0k5NFdpeGlFRlV0TjlVcHVB?oc=5) - Yahoo Finance UK
+- [general] [Billionbrains Garage Ventures Limited Market Cap – NSE:GROWW - TradingView](https://news.google.com/rss/articles/CBMid0FVX3lxTE9teGV0eFNqUzcxdkpFNEx1R1JqMUlyOE1KS1JoWHpyTmZtVWFuSTdYMmV3cjFSUFQtdU1qUXJYUjFRRC1oVzk1YmNJQjFDNlNtcnJ0dEtBaHVtM0FGUjlvTWZyMFRaMVlzS25SOU44Si1NeV9Gd3JV?oc=5) - TradingView
 
 _Automated research, not financial advice._
