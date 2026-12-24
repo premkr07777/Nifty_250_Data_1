@@ -1,4 +1,4 @@
-# Bosch Limited (BOSCHLTD) - 24 Dec 2026, 20:28 IST
+# Bosch Limited (BOSCHLTD) - 24 Dec 2026, 22:13 IST
 **Why it is on the watchlist:** Score 9.8: 3M +15%, 6M +37%, fundamentals +3, news +2
 
 ## Signal: **BUY**
@@ -14,6 +14,7 @@ Bosch Limited engages in the manufacture and trading of automotive products in I
 **Management:** Mr. Sandeep  Nelamangala - Joint MD, President of Bosch Mobility India & Whole Time Executive Director; Mr. Guruprasad  Mudlapur - MD, CTO & Whole Time Executive Director; Ms. Karin Gabriele Gilges - Executive VP of Finance & Administration; Dr. Hueseyin  Oezmeral - Executive Vice President of Manufacturing & Quality; Mr. Raman Kumar Singh - Senior Vice President -HR; Chindal  Cheong - Vice President
 **Valuation:** PE 3.102633 | P/B 1.1155922 | ROE 0.23295 | D/E 2.68 | Analyst target 2656.18
 
-## New headlines this run (0)
+## New headlines this run (1)
+- [general] [Bosch Limited (NSE:BOSCHLTD) Allots 44,24,41,500 Bonus Shares in 3:1 Ratio - Kalkine India](https://news.google.com/rss/articles/CBMiugFBVV95cUxNd2FhX0xmMnJYSy10SE9PZ3Bnd2NSckdtSnFldy1weW9hTmNfM3FIcjNHRkM1SVc2V21sd2l3MF9qaUhVbkluN0s0amd1MFdKYUlYZjk5bkdaaTJZRnVWSGxzOVQ2Q2VHMFBrVlpNRzkwcWxlU0lXTHN6YVJKbkV4R0JfbHgxMTdoTDdaYkFIVG9tdXpqazFtWUJ0Qk9pUnRlOXp1RmFQYmtSb3dOVjJ5Y3RtMDBGSU5tUVE?oc=5) - Kalkine India
 
 _Automated research, not financial advice._
