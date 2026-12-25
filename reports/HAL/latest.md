@@ -1,4 +1,4 @@
-# Hindustan Aeronautics Limited (HAL) - 25 Dec 2026, 20:28 IST
+# Hindustan Aeronautics Limited (HAL) - 25 Dec 2026, 22:14 IST
 **Why it is on the watchlist:** Score 8.3: 3M +19%, 6M +28%, fundamentals +3, news +1
 
 ## Signal: **BUY**
@@ -14,8 +14,7 @@ Hindustan Aeronautics Limited engages in the design, development, manufacture, r
 **Management:** Mr. Ravi  Kota - Chairman & MD; Dr. Barenya  Senapati - CFO, Director of Finance & Director; Mr. Shailesh  Bansal - Company Secretary & Compliance Officer; Mr. M.G.  Balasubrahmanya - Director of HR & Whole Time Director; Mr. P. B. Rangarao - Director of Operations & Additional Director; Ms. Nirmala  S - Executive Director (Tech) and Chief Designer of RWR&DC
 **Valuation:** PE 39.94934 | P/B 8.631396 | ROE 0.23639 | D/E 0.023 | Analyst target 5835.769
 
-## New headlines this run (2)
-- [general] [HAL’s Tejas Mk1A Nears Delivery as Order Book Stays Strong - Equitypandit](https://news.google.com/rss/articles/CBMikAFBVV95cUxNaGd5R1ZsX0VUa0FtTUxiTlJ0eFdIRUYxR0ZOTVR4M2g5clBiTXJuRG13MVdWQVd4U2Zrdkx4c0xZa0JLV0ZEZ3Z6VlFFNF9iZk1DYUpwLXNjVldRVzdvM1NvZzRsVnFSNFZVUzcyQ2lQRXN3VGdIY0RDVkN4Q3M0Ql9yN0hCRy1HODlEWVFCX0g?oc=5) - Equitypandit
-- [results] [Merritronix FY26 Results: Net profit nearly doubles, revenue up 37% - scanx.trade](https://news.google.com/rss/articles/CBMivgFBVV95cUxNS1dzYkVrLURud2pnWjBQTUQ2bE5XSVR5OHR2dXc0NVVIcnZDekYzUGVHMGZVVmZuYjdOYThqcUp2cFJXcS1qTG01U1JyRkNLX1NyS2V3OURXVFBpRVlfRFR5d2pKS2oyRDBmUXhVbHJPajhpR3h3b05FYTFTc0RnNzVPcFJkMENvcnJOZDZhMl9CY1VmV2JTYkhuN2hzREJ4am5GOEJPQkZmRlFENlp5RTF5aDRxZVFXRHluWE5B?oc=5) - scanx.trade
+## New headlines this run (1)
+- [general] [Sidelining HAL From AMCA Design Risks Delaying India’s Stealth Fighter Past 2045, Warns Former HAL Executive Director - Defence.in](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeFJwWHFlNl9XSlkzc01pSFo4VU13UTZiai1UUzR0bVpmenNaWFNuc0xmT2pnRDMza3RodzZtdEN6RWR3ZnlOSnZEVTlpeUNrTnNadmVFOFpJeGQ0ZWxRdEQwN1A1OTE5Z3FZVmU1U0Vsd0hsX0tDcDlfSkszVUdjdE4tWlRHZkhhaTM4U3pvXzRuTDVkZEpHc0tDSjdiUC01VDJFcjFTZWV6RS1uOXhRcFZuRGJ0TmhtZWVCdmd0a0h2N3AxeWEtcXNWOFVLb2JET2N5d2RFczVCU1dJdDRpZG1GYw?oc=5) - Defence.in
 
 _Automated research, not financial advice._
