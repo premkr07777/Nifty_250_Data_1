@@ -1,20 +1,29 @@
-# Hindustan Aeronautics Limited (HAL) - 25 Dec 2026, 01:06 IST
+# Hindustan Aeronautics Limited (HAL) - 25 Dec 2026, 13:19 IST
 **Why it is on the watchlist:** Score 8.3: 3M +19%, 6M +28%, fundamentals +3, news +1
 
 ## Signal: **BUY**
-Score +3.0 (technical -3, fundamental +3, news +2 x1.5)  Confidence: low (no AI analysis)
+Score +9.0 (technical +3, fundamental +3, news +2 x1.5)  Confidence: low (no AI analysis)
 
-**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
-**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': -7.6}  | Max drawdown 3Y -45% | RSI nan
-**Trend:** price below 200-DMA; 52W range Rs3480-5762
+**Price:** Rs5678.0  | 1M +15.7% | 3M +17.4% | 1Y +35.7% | 3Y +108.5%
+**Yearly returns:** {'year_-1_to_-0': 35.7, 'year_-2_to_-1': -7.6}  | Max drawdown 3Y -45% | RSI 66
+**Trend:** price above 200-DMA; 52W range Rs3480-5762
 
 ## Company
 Hindustan Aeronautics Limited engages in the design, development, manufacture, repair, overhaul, upgrade, and servicing of aircraft, helicopters, aero-engines, avionics, accessories, and aerospace structures in India and internationally. It serves national and international defense customers, as well as civil customers. Hindustan Aeronautics Limited was incorporated in 1963 and is based in Bengaluru, India.
 
 **Management:** Mr. Ravi  Kota - Chairman & MD; Dr. Barenya  Senapati - CFO, Director of Finance & Director; Mr. Shailesh  Bansal - Company Secretary & Compliance Officer; Mr. M.G.  Balasubrahmanya - Director of HR & Whole Time Director; Mr. P. B. Rangarao - Director of Operations & Additional Director; Ms. Nirmala  S - Executive Director (Tech) and Chief Designer of RWR&DC
-**Valuation:** PE 39.606586 | P/B 8.631396 | ROE 0.23639 | D/E 0.023 | Analyst target 5835.769
+**Valuation:** PE 39.94934 | P/B 8.631396 | ROE 0.23639 | D/E 0.023 | Analyst target 5835.769
 
-## New headlines this run (1)
-- [deals] [India's $35 Billion Rafale Deal Nears Signing; Hyderabad Tipped for Final Assembly Line - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFAwM1ZjVGZKbTJJZFdEVm80QmpDQlliSk1ZM3FLODhuejcxeXFNOWx2MGhnNzJrZF9FZFdnSUlMZFVYUC1yQkhXeXNWYlFNd2tsN2dhRUlENEh6OTBtNTEtaWJ0T1dyN2RGcjRuOGJmWm95VGJCMGc?oc=5) - BigGo Finance
+## New headlines this run (10)
+- [general] [Sidelining HAL From AMCA Design Risks Delaying India’s Stealth Fighter Past 2045, Warns Former HAL Executive Director - Defence.in](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdjdRSHcwNzVHVVlsSFlqVlpWYjA0THBjYlVXRUV3U3BNNi1yNF9vcFd0X3haTUJqaG8zVG4xOW1GNTZxS0hZVFpLaWpCejlrMWx3UlF2blNEOUpuNEU3VTVqS3ZPYVQySnlEMWJGZENuQ0wzSHVFdTRVbG1wZU01cDVCc0M5UHBCak5ZQU5KTFU0UHRQNi0xMHVidERvY0lwa2NETzBZQjZwc25rajZVeXpkSHpsSDJmNjRqdlZmbDlCaEhHdVJuWjZlRDcyRldwUWhEVWFlRmJZYlFCRTBIZ2dRUmVnWXNhaVVYVmc2ckw?oc=5) - Defence.in
+- [general] [HTT-40 Ankur: India's New Military Trainer Aircraft - KarloBag.eu](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZTRkT3V4NTd2QWc1OF9zR3F5VGFkZm5DR19qbTktR2ZhcDJrQkVPWmVoaTRzWFBHTjBYdENwYXZhX3dzVTE3TlVmS29adFNsSUFiUUR3MkFxUjRkZ1VtdnIxWmlDU01RXzdBckRqb1FwMURiYk03bXh0TDRTOEVvU3ZwckJncmE2cHdTbEVqSmZSX0lLM0hiQ0llMnppLXN4cjNFUnd3UzJLVWNtM2o1MGFtTU1mOU81?oc=5) - KarloBag.eu
+- [general] [Hindustan Aeronautics Stock Enters Tejas Delivery Test - AD HOC NEWS](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWEJ2NzY4cXFkVUJEb19OUk91N0VCTWJzeE9xcmFrY1B1ZU0wVHdHUkw4bEFMYlVZZG1UcWJoQ1UweHJLazNLSXAzTnhZcmtRMzlwZkxXQ2VVSi1tem5tSGNBMHYwRmJ4dS1hSGFTekdkX19oVnFNV1FMajE2bWppVUp0UmtqdVI5OTMxcWVGNG1PaTBXRlM4Sk1JZ0RtOVBqOU5SS3VKbHNkR25UWDZjdVVLaw?oc=5) - AD HOC NEWS
+- [general] [Maharatna Defence Stock: 823% return in 5 years! Rs 2.5 lakh cr order book – Should you BUY now? - Zee Business](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdmdvTWliLXVaREN2OWItc3lsZjEwTHFpNVlLRWQ3WFBzMFlhdzJfR3d3ajZqNGtPX3ZZRjVlc0lRUWNUc2FmUzBKQUp0a3BUend2a2xJT1pnbkJUNXBOeWJjN2dybFkwNXhlWFNaaHc3T0tuQldqTWdjSzJ3d0ZBcmFaWUhURWdkMk1sajVNRWNaSTE2QkZsNTZfQkIyVXV4M21UQWgtUnNaeDk5U0ZJdk1Qd1h1dFZiN3NPWkJ1VkIyTXlhNkEyQ2sySmNDbmVjbGc?oc=5) - Zee Business
+- [general] [HAL Celebrates 87 Years of Legacy and Innovation with a Focus on Future-Critical Technologies - PSU Connect](https://news.google.com/rss/articles/CBMizwFBVV95cUxPNlJaQzE3ZThBcHpLMVp6TXQ2N1RSNXNndzlicHhDX1dFSE1pSU9abUVPbU1lNG1IMEVadUVNUlJQQnplX29GNG9YZkFNMDV5ZUhRVjRtUHlxS0ZsUzRRcENyLVJNU18yT0l2RU1TbHNoOGZROGNxM0FsQmdZTTNubHEteTI2MHlIalYzaDlxQkdzbWd6MlA1NWMxRWtxMDkwSEZVZmFRRGwwZ1Q4SFROYThPZzVXajQ4T0VpTkk3SUgyTTRsNmhQelFtbFVkZ2M?oc=5) - PSU Connect
+- [deals] [Astra, Rudram And 114 Rafales, India's Rs 3.25 Lakh Crore Fighter Deal Enters Final Lap: Report - Swarajya](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZkk5TUY0bENDZHR5cFZETVRsZXlBdGctY1RMZW9XcHJaNWVuR2pQcVhCV05EaVhwb2NWYmNNNmRVdDBfNkZpcHplZll4QmRtT0VuYWFtMkpJbFFuR0hRVHJhZDVJajI3b0FyZVJMdkhQZzVvZTZBMGR3QWNXNmFsQmRPMGpLZnlOcnVMcGFUMFlSTkU3VS0zZ21ZeXFUTzB5RVJFdHpKWkRyOXo4Tzd6V3ZxYmRESmIwRjJXUDE4NG9EcVnSAdMBQVVfeXFMTWMxQkdvR3owcXFIN0dueGFhQjR0YjRNcFZWWDZfVFFQa29GZFNNeWZablhDeVZ6ZXlCYzhuNUxVYUhiaERUZHUtSWhzVHhlVDN5bE9iOVZFS3lScEY1eVVPdWdyX0FMbFpLbGRIWk1XUzdUdWdhck02dFdsczh6OWpCbm5Ra0g0OUZyUnM1QWFFNlVYTWMtUEF1ZEdZaHZzaUV5NjV5c0FnbDhDT2dzY0RiZnl1ME9NNzFfLVRMZlllOVBEekN0Q0hfaWx1djJjQmlOdw?oc=5) - Swarajya
+- [products] [Rajnath Singh urges DPSUs to focus on indigenous R&D, advanced manufacturing and global competitiveness - DD News](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYlRhTlNFN0RMWlVsVGpGTGxwQzVueWhIOEVIeHZHRElfam1abHozNHlEejlLZnM2YnhmT0FLMXAtRHFqeGNUUGJ6cnlYc1l6Y1pXQlpiRHNiV1Fsb25mcU0wbHlKZWNzZTdGRzdyaG5mekpYc3FkUjB4azc3UmIwTDJ0a1ZrLWNfWHF3THc4TEpoUGpUSmloVndmYVZTX0JxV2MzbmwycXVQN1VJYmZrLWRpZEs0bUM1R3hyY1M0c3Z5TlNSYUE?oc=5) - DD News
+- [management_regulatory] ["One of the most illustrious chiefs of the Indian Air Force": Former IAF chief AP Singh recalls 1971 victory, pays tribute to Air Chief Marshal P C Lal - https://www.indiagazette.com/](https://news.google.com/rss/articles/CBMimwJBVV95cUxNbkl0akd4R1c3R1FIZzhQUTZWWjVmX29ZcFg4azBXdXBYVGNIYTFmYkJZbktuZjZ1TzYyYk44YTdVTDEtajJEYTZvQ25tSGttemVvV1NhWVY2a3dCN3VKLUFSLXRKY0RSXzVoXzdteEJPcUlPZmNkRDlaMG5VX3lwN0xXS0p2WUVYZVV2R1Y5VFl0YVNZYk1TdnE3X2swWUFyOElVQmpnNXQ0ME9vS3pxM1A1Z3pBclNWdTdueU55ZlJURjJmMThGTlJ5LUNZeUN1VkxRbnp1T1VCTUw2Mm10MnExVnkyanBwaXF4Wng5X0tELVhqLUtzdmwwZnZZWGZ6QzZITF9YZmlUanR2SEQ2TDBHV05wV1ZPU284?oc=5) - https://www.indiagazette.com/
+- [management_regulatory] [Max Estates (NSE:MAXESTATES) Appoints Former SEBI Chairman Upendra Kumar Sinha as Independent Director - Kalkine Media](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNV0VmWW1lV3pwckw4OGw0OFR3XzZfdS1ZVjRReHBYdF92MF9nNkNtWHdIVUN4cThPd1VXeFZYT21sZmxKT2o1aE41bHJKVWZUMGJzdmlQbDhpbmpucE1TdmhvNGdXdTI0dzdtcHVuMWgzbk9sVWs1RGJEajJHSWFIWllGT1FOajdLY0lVX3J6WDVURFpBV3FqX2JGdTRKdExEZExUWHRGb0NMZjZ5T2JTOHYtQXRudWcyUEU1THJ5N2pzTlQyeWpJQXRaY3NPRTdueEo1ODBMMDBxTUlTQmxN?oc=5) - Kalkine Media
+- [results] [Suven Life Sciences (NSE:SUVEN) Reaches Phase-3 LPLV Milestone for Masupirdine, Topline Results Expected May 2027 - Kalkine Media](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNc045THU1UnN5RU1OMkFHTWk5QUpmTXowN1J0UVZiMVdkb3V3eUxrOHk4UC1KNFJ2d2M3VUxXYVkzVXk4cWQ2YlNSOUtTVXlKN2ljOUVWcGRaRFpqdFA1cDYzZWNJN0paY2JhakVmbVhITlZ3UG5vcVNnc2xySkxmS0pLNzJPSVk2REl1WFF4NkJzdTN1dEhJOTNjZURfXzBwWkNscEdpTHJGSVEwc25wSDhQVHBrWHV6dE9keWpOR2VlT3c0b2t4QjFCSWVHVHY3OUlwOFZMZHBQQWc0S0RRRzhqcENFYjNvRkZQdA?oc=5) - Kalkine Media
 
 _Automated research, not financial advice._
