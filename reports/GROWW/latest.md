@@ -1,4 +1,4 @@
-# Billionbrains Garage Ventures Limited (GROWW) - 25 Dec 2026, 16:28 IST
+# Billionbrains Garage Ventures Limited (GROWW) - 25 Dec 2026, 20:28 IST
 **Why it is on the watchlist:** Score 6.8: 3M +24%, 6M +19%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -15,6 +15,6 @@ Billionbrains Garage Ventures Limited develops a direct-to-customer digital inve
 **Valuation:** PE 56.03271 | P/B 12.857602 | ROE 0.28331 | D/E 0.661 | Analyst target 238.33333
 
 ## New headlines this run (1)
-- [general] [Groww shares up 22% in 3 months; becomes 1st investment platform in India to cross massive 5 crore demat accounts - Livemint](https://news.google.com/rss/articles/CBMikgJBVV95cUxNck5Yd3NqQ0QtTXlxQTFhX1dnTnMxWE5iWU5EdTlFWUViVUZnYTljM0lhakVqMVFTMnFCYnJkT2xwQ21qQVlRWDFNc3JRMGJQYTM0NjNRQ0FwTGMtbXBBaFNBVVFUczVpaXNOOWtfVTJpdm1Qdm5CWE9kSWpvQ0VHbllHVFE4M3NCOUo5dGJROHQ1dEEwZXZxc3NvRFlJMUVsZVY0RXJkTnVlakJkVV9pV0l6M1o0ckVfMU0yZmxDRnlMYWFkZzlzMmp1WENVSE93ZXZmWnZKanJSVllYa2tOUE1IeGpDWGF3UHZHSTF2OUZLVVFlR0xZQUdkRldEQzJlVW1YdzliUG92bm9nRjA2cU1B0gGXAkFVX3lxTE9tbDZzS0NtZ3lQbkkySmpULWl1UVhibTV1MU13NjVXREVrLUFFX1l2c21Vd1I3RXhFOUxwUTc2RWlmVkc5bzl4TTFDNjhlckRGZ29WZzREeEYyTnQ4eXQ3RW5VdGh0bUxlN1lvb0lqTzR6bndlS09DMVhTSUhkbHZ5dHZoLXhVRm1LV3lhWllkVzRLeGVYRzZ5amxFWnhENGpDOC1aYW1iM0htTXU1STc3cGs4MmJRN2FPWjNLa3lBLV9haEJMSjZLTnRDWHVJX2dNdWNnQVVtWWtNZGZiTkFrQ3AwaldheGxVMjBVNFpHcHFyN2E4V0hEdDk0Y2dvbnZpZUhrNXk1a0RvWUUxQTNMLXR1WVEyNA?oc=5) - Livemint
+- [management_regulatory] [Groww shares up 22% in 3 months; becomes 1st investment platform in India to cross massive 5 crore demat accounts - IndiaIPO](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMHNVVEpPaG9wdlJEZ3Z0dkhQbE1yRlZ2U2RVNEFpS0Q0bEV3VmhxR0stVzQ2ZkpFeEpXbnVkXzRwa2NjV0ZjS1Q4QmN3aWdfWm9ncEk0NGRVendBZlRnR042cDJpNmN5RW9LVmxxVnpWT3h6eHRWNy02QWxLT0lmaUtZWVltTDJIMDJDWmdCMWZxSHFxMDMtc2VQeUFXRW8xUGJrZm1VeG9obi1Gb3NqU3cyMGYxWktablhBN09Fa3lTNzR3cVRFbkNoTDdhQ2NWa0xTOHlHSUdaUEVjd01jbA?oc=5) - IndiaIPO
 
 _Automated research, not financial advice._
