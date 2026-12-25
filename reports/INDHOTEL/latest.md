@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 25 Dec 2026, 13:19 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 25 Dec 2026, 16:28 IST
 **Why it is on the watchlist:** Score 6.8: 3M +19%, 6M +22%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,9 +14,8 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Management:** Mr. Puneet  Chhatwal - MD, CEO & Executive Director; Mr. Ankur  Dalwani - Executive VP & CFO; Mr. Rajendra  Misra - Executive VP & General Counsel; Ms. Melisa  Alva - Senior VP, Compliance Officer & Company Secretary; Ms. Deepika  Rao - Executive Vice President of Select Service Business & Corporate Communications; Mr. Prabhat S. Verma - Chief People Officer
 **Valuation:** PE 56.66452 | P/B 9.183215 | ROE 0.16541 | D/E 22.018 | Analyst target 905.5714
 
-## New headlines this run (3)
-- [general] [IHCL Opens Ginger Vadodara, Sayajigunj; Strengthens Presence in Gujarat - Travel World Online](https://news.google.com/rss/articles/CBMioAFBVV95cUxOYTVOWnh0dEtyTTBGYm1uRjZSaGFTZnFjb2t5cV9FU3FnYnFNUmloLTJSUTRTdEFnZFNUOUhhb1NCSWJhMm0xaHhYZDNZNy1lTXpsUC1GazVyamNWd2JyamdISGtjZExhWTgtUmZOS1NtRzJpbUYxUklfdnRqd2EyMFlyYmNvRFd0NjRXbXFNc2ZoLTJPYzJfVzZsc2NpY3hj?oc=5) - Travel World Online
-- [general] [Top 10 Best Hotel Channel Manager Software In India In 2027 - Inventiva](https://news.google.com/rss/articles/CBMimwFBVV95cUxOYWw5VnpOalg3RnRoTTFyQ1Z1ZjFLVE91XzN2bm1GWDZXakxVRlQ4R0JWWXFsN1cyOGkxWlEycWxBM2lfdVNRR2dfNWZKMVduQzEtWnRHMTQyRTJRQVhlemJaQ3pCVzNJeEJud0FtU3M5alpQdVQ3R2E3UWViMlZ4Vlg3QmVPTkVIT3R0eHJaeWJDU2t4cFpjYTlpWQ?oc=5) - Inventiva
-- [deals] [Krishna GVK Luxury Hotels Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit](https://news.google.com/rss/articles/CBMijwFBVV95cUxPaXFVMmhzWWkyR3BWc3drOHVuczNFZHJlRjgxWmZuYWJBb0o5cEVEU1R4M0Z6R1RET1hvQ1hTTnY1UjdsRnV0UjlpZ3A4dXM2UDlTRXFHMjRvVHVxUGFTcVI0VGk3TFAxMUxqWXNyS0d4eFk5bDhTdlZlVl8tRUhwSEE3WmtGOHEwbmljOHNmcw?oc=5) - NDTV Profit
+## New headlines this run (2)
+- [general] [IHCL brings an 18th-century lakeside palace to life with Rambha Estate on Chilika Lake - Hotelier India](https://news.google.com/rss/articles/CBMixwFBVV95cUxOX2liQlctLTJVaUFlY3dCYS0xWEFXUGdIeWwxVWV4dk1ldUFUcmhCYktlczZvak9uN0ZybUJwdHRJSTRvMEJJdDhNam0yYkxZV2JKczA4Vjdvc1BVWG85SGM3ZXA5S0c1NERsS3paMG5GZzA1a2ZkMTRndkVRbGVELUdwaUNJWjZyaVhPbWNPTU5XWHNQMXUtMDRxbUM0SWN6M2d0SXN4RmxKcnNINXRiSjJ4R3ZadVRDQUVieUhkNkRwYWRhNlJF?oc=5) - Hotelier India
+- [products] [Accor Enter Into A Strategic Agreement with Adani Realty, Adding Four Hotels To its Portfolio - Indian Retailer](https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ0NsY3VjWF96QWZTTFpFUzBhNHNKRjdNOUlyYlpHNVlNN1lnTGtWZGszQmk3RzNMQl9kRm51VEIxa2lGZWJpTnpCRVozaGVPb3dmWTBWNnFHQUtWZXlQa2c4LUl0T2kyc1E2S0tRNkJNX2RIQndnb1NXc1NQSVlCMGV3Tl9NX2NVQnFEM05qZkxza3FYaVBKck1zV2xub0wxbndhMHRnSFh0V251SFJJdTlGNE1PMVUtWXZmZkUzTHdiWDNzNWRDSFFlS1c2REU?oc=5) - Indian Retailer
 
 _Automated research, not financial advice._
