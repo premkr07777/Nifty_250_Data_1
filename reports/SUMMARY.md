@@ -1,4 +1,4 @@
-# Summary - 25 Dec 2026, 22:14 IST
+# Summary - 26 Dec 2026, 00:53 IST
 
 Ranked best -> weakest:
 
@@ -8,4 +8,4 @@ Ranked best -> weakest:
 | KALYANKJIL |  717.3  | BUY      | BUY      |     7   |     0 |
 | BOSCHLTD   | 2900    | BUY      | BUY      |     6.5 |     0 |
 | GROWW      |  239.82 | BUY      | BUY      |     6   |     0 |
-| INDHOTEL   |  880    | BUY      | BUY      |     6   |     0 |
+| INDHOTEL   |  880    | BUY      | BUY      |     6   |     1 |

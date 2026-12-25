@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 25 Dec 2026, 22:14 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 26 Dec 2026, 00:53 IST
 **Why it is on the watchlist:** Score 6.8: 3M +19%, 6M +22%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,6 +14,7 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Management:** Mr. Puneet  Chhatwal - MD, CEO & Executive Director; Mr. Ankur  Dalwani - Executive VP & CFO; Mr. Rajendra  Misra - Executive VP & General Counsel; Ms. Melisa  Alva - Senior VP, Compliance Officer & Company Secretary; Ms. Deepika  Rao - Executive Vice President of Select Service Business & Corporate Communications; Mr. Prabhat S. Verma - Chief People Officer
 **Valuation:** PE 56.66452 | P/B 9.183215 | ROE 0.16541 | D/E 22.018 | Analyst target 905.5714
 
-## New headlines this run (0)
+## New headlines this run (1)
+- [deals] [IHCL opens 50-key Ginger hotel in Vadodara’s Sayajigunj - Hotelier India](https://news.google.com/rss/articles/CBMinAFBVV95cUxOeFdPT2lSbmZCbVZGdVdPUzV0bVJmQkFReElLUVRZdDFIc2tvX2dDcTR3Wi1NWkRJajRxcmwwUFJOZlR3dG1FNktGTkk4VTIxbUxEN0Jxd2xvbnUtUWhmbzF6REJvaGt3M3pIbHJoS2lYdTZXWU9jb1ZSSzBUU0RLdVZEVTE4V081d1Zta0JZcUFzWFQySFY3R0RtS2Y?oc=5) - Hotelier India
 
 _Automated research, not financial advice._

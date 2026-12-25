@@ -1,4 +1,4 @@
-# Hindustan Aeronautics Limited (HAL) - 25 Dec 2026, 22:14 IST
+# Hindustan Aeronautics Limited (HAL) - 26 Dec 2026, 00:53 IST
 **Why it is on the watchlist:** Score 8.3: 3M +19%, 6M +28%, fundamentals +3, news +1
 
 ## Signal: **BUY**
@@ -15,6 +15,6 @@ Hindustan Aeronautics Limited engages in the design, development, manufacture, r
 **Valuation:** PE 39.94934 | P/B 8.631396 | ROE 0.23639 | D/E 0.023 | Analyst target 5835.769
 
 ## New headlines this run (1)
-- [general] [Sidelining HAL From AMCA Design Risks Delaying India’s Stealth Fighter Past 2045, Warns Former HAL Executive Director - Defence.in](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeFJwWHFlNl9XSlkzc01pSFo4VU13UTZiai1UUzR0bVpmenNaWFNuc0xmT2pnRDMza3RodzZtdEN6RWR3ZnlOSnZEVTlpeUNrTnNadmVFOFpJeGQ0ZWxRdEQwN1A1OTE5Z3FZVmU1U0Vsd0hsX0tDcDlfSkszVUdjdE4tWlRHZkhhaTM4U3pvXzRuTDVkZEpHc0tDSjdiUC01VDJFcjFTZWV6RS1uOXhRcFZuRGJ0TmhtZWVCdmd0a0h2N3AxeWEtcXNWOFVLb2JET2N5d2RFczVCU1dJdDRpZG1GYw?oc=5) - Defence.in
+- [deals] [Indian Maritime Security Gets A Big Boost! HAL To Upgrade 32 Coast Guard Dornier Aircraft - Indian Masterminds](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa0p3TDdSZ0JFWVp0UDNzY0sxLWJHVnNIaW50ZlRTUXlOakZwd2toSm93WEFLMDVtcHFEcmw5STZMVWwzMEx5YnM0aWVYbDhYdGd1UHBCUjlHT0hUTWxDZ3VLUjVaTG5BOWNtRVpDZnQta211a3d0Tmt4bzEzaEpYXzAtTHVubU9BVTVldnlRQ1YzVlc4dHdpWlN1Xy01cjZ1M1dtRm1FdE0?oc=5) - Indian Masterminds
 
 _Automated research, not financial advice._
