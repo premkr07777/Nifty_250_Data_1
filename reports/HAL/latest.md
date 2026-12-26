@@ -1,4 +1,4 @@
-# Hindustan Aeronautics Limited (HAL) - 26 Dec 2026, 12:59 IST
+# Hindustan Aeronautics Limited (HAL) - 26 Dec 2026, 16:00 IST
 **Why it is on the watchlist:** Score 8.3: 3M +19%, 6M +28%, fundamentals +3, news +1
 
 ## Signal: **BUY**
@@ -14,9 +14,8 @@ Hindustan Aeronautics Limited engages in the design, development, manufacture, r
 **Management:** Mr. Ravi  Kota - Chairman & MD; Dr. Barenya  Senapati - CFO, Director of Finance & Director; Mr. Shailesh  Bansal - Company Secretary & Compliance Officer; Mr. M.G.  Balasubrahmanya - Director of HR & Whole Time Director; Mr. P. B. Rangarao - Director of Operations & Additional Director; Ms. Nirmala  S - Executive Director (Tech) and Chief Designer of RWR&DC
 **Valuation:** PE 39.94934 | P/B 8.631396 | ROE 0.23639 | D/E 0.023 | Analyst target 5835.769
 
-## New headlines this run (3)
-- [general] [Indian Air Force hosts grand air show in Jaipur - News On AIR](https://news.google.com/rss/articles/CBMifkFVX3lxTE1XTFhMUVhEbGU0ckhBTFM0cGMxYXpmbjUyQ09Vb1M0SC1aa2k1cmFhQUFSUFNrMHJ1cUdtRG5uLVU1WVZiUmFxdGQ4cXNBNzNzRVUxRDNGbmlGVEZDLVAyQTB5X29Gemlmb3lLbXdTVnZYU1dzUjNSTGpwYzM5QQ?oc=5) - News On AIR
-- [products] [AMCA consortium award marks shift in India’s fighter aircraft manufacturing - Asia Pacific Defence Reporter](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR2lHNnZkdG5CaUZyUWo0TFdhNlhGbWg0M0kydURkUjJNZUJqNVFzMDFoazhwVXVPX29KdmdMSUdBaS1FV3Y1MFdzY0sxVEE2ck1kQ0l2ZS05bHJQWHhuU1JoMnVRZnZiOFZybk5xUUdYeUExVTBpWTRrakpjajJOT0hPZjBVVHhocGtiajJvam9tYzhTMlZFd0JOM0J4TTRaa2ltZm54Z0cwOHYyZC1BdDM2dmYtTDhSMXVr?oc=5) - Asia Pacific Defence Reporter
-- [management_regulatory] [Crisil Upgrades Ramkrishna Forgings' Outlook to Stable, Retains AA- Rating on Rs 1,950 Crore Debt - Kalkine Media](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYVJRRVZ2UHlEUE1kbjlJam5YOHVjc2J1RFlHQk1xdjFRRS1lems4X3lXRFdDaTlMY1dicF9sNXpfZWhzcldDNF9CU2otcjJWUkVCWFpKaEZVai1GVXJpNUxQSHkxM3BVd0hfSHZuVFlTVGRrNExBak1fQzRORGJ4Q3NnTFY5bDNBTVV0QW50bnA2NXNyQWY4UWhIdm51NFk1bjhSQzRud2pOWFhoU0hCejRTaWxKNmNGcEZvMWI1R05pX29wTWdIdUlGSEdZRnNaNDRQcktFWQ?oc=5) - Kalkine Media
+## New headlines this run (2)
+- [general] [HAL to hand over LCA Tejas trainers, HTT-40 aircraft to IAF, Dhruv-NG helicopters to Pawan Hans - DD News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObktaUndqb3ZkSXh1WGtDMzNMcjNJM1VVTGFxUmNic1NOWXRiUjNmVjZMd0JKU1NxaVBzVS1heDJKek1fdU81Uy03c1JoRTI1N3FWQTdsMDgwVnBpZnJYeFFxeTVRVEl4c1pkQTdtRFpySHhhOVJVR0xWSnJzZkNVaHZwMDg3amJVVksyRXYtSlo5UmV3YlBqNzNGc0NHQmdSemJCamprbU1JY1V3SGFTWFBwbFlPMFlqeEc4?oc=5) - DD News
+- [general] [HAL plans to offer Rs 150cr business opportunities to local industries - The Times of India](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcVZEV1lYNEdXYzlzX28wcW5FWUl3aFY1dS12X2JiZ2JiYWdSTDY2ZHlWMUxxM3ZpSjdoQW1zcnI2clJzTUVzV2M5dFVocVBQbUFaNUdsRjN2SHM1Q3BjNlNibjcxa3ZlVlpNdW1JUTh6MGRuS0pDMzkwR1JuZ3g2ZVBrLVlFSGF1M3Z1WHhwejltQy1QYlpWTXMyWFRfb2x0Y0VCYU9WV1J4TmdWVVFfczN1X2Vpb2FmU1U5aDJDdXBheUdiN2J0RVh2SWNKRlRPalhqYjRfRE13N2N0R20xN2xR0gHiAUFVX3lxTE1xVkRXWVg0R1djOXNfbzBxbkVZSXdoVjV1LXZfYmJnYmJhZ1JMNjZkeVYxTHEzdmlKN2hBbXNycjZyUnNNRXNXYzl0VWhxUFBtQVo1R2xGM3ZIczVDcGM2U2JuNzFrdmVWWk11bUlROHowZG5LSkMzOTBHUm5neDZlUGstWUVIYXUzdnVYeHB6OW1DLVBiWlZNczJYVF9vbHRjRUJhT1ZXUnhOZ1ZVUV9zM3VfZWlvYWZTVTloMkN1cGF5R2I3YnRFWHZJY0pGVE9qWGpiNF9ETXc3Y3RHbTE3bFE?oc=5) - The Times of India
 
 _Automated research, not financial advice._

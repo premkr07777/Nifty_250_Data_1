@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 26 Dec 2026, 12:59 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 26 Dec 2026, 16:00 IST
 **Why it is on the watchlist:** Score 6.8: 3M +19%, 6M +22%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,8 +14,7 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Management:** Mr. Puneet  Chhatwal - MD, CEO & Executive Director; Mr. Ankur  Dalwani - Executive VP & CFO; Mr. Rajendra  Misra - Executive VP & General Counsel; Ms. Melisa  Alva - Senior VP, Compliance Officer & Company Secretary; Ms. Deepika  Rao - Executive Vice President of Select Service Business & Corporate Communications; Mr. Prabhat S. Verma - Chief People Officer
 **Valuation:** PE 56.66452 | P/B 9.183215 | ROE 0.16541 | D/E 22.018 | Analyst target 905.5714
 
-## New headlines this run (2)
-- [general] [Taj Puri Resort & Spa turns 2 and celebrates with coastal Christmas magic, festive experiences & community engagement - ODISHA RAY](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ002alM0aTRuQ2QxY29IS3dneld2eG9vRmFnWUs3WWdKbXVfQlRlRGRCOWRqSkFTZUlaM2VFTDVJWTc1U3JqaDI3RFc3dVUwY2hQVVRhNzM0RnhseHNKcmFOc1VPWURSNDliYUVQcHc5Q3FxYU9hSTFjVXpPU1F5c2Y3R2o1ckt1T2djMlM5Q0dHSTN4SDUyckJ3b1NoSnFNY3VRcmxQRjlvOEpfcDBGWkRvcXpiTVVBMV91ZGFCVnlyV3ZkMzNuWGRPWDdrS0p1?oc=5) - ODISHA RAY
-- [results] [ORAVEL STAYS LIMITED (PRISMOYO.NS) Valuation Measures & Financial Statistics - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMib0FVX3lxTE9KMGdjbFRpdmJEXzdiQWs0TlZfa2xJamp3R2JaZ1lZT3N2WGRkWXdsY3lsYjRYQWNnWlFPR05YSWdjTGhnR2lMMVk1Vzd1R0pFVXRYWThUSy11djRRbXdmMTBUNnV6MjVadjhIamo5VQ?oc=5) - Yahoo! Finance Canada
+## New headlines this run (1)
+- [general] [IHCL Revives Rambha Palace As An 18th-Century Heritage Retreat On Chilika Lake, Odisha - Outlook Traveller](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaXZwVUZwU05Vb05uNWxvZU05MVh6UFJZblpYQV8xTkJoajliVHVDdjNTRzMzXzI5dENBRVVWZW1nMy1NeEp4OGJkOUpwNjhRQUZnak1hVUlZUmRBc1NVcXJzZ3plUEpxRzg0S2dxaDZrQ3FnMXJRdXlBNUJyalBZM1d4WjZ6S2Y4RXdrZURJR3RpS0lpTmdaZXZmOW5oTFk5aEFzSEF3ay12dw?oc=5) - Outlook Traveller
 
 _Automated research, not financial advice._
