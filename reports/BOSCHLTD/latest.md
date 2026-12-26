@@ -1,8 +1,8 @@
-# Bosch Limited (BOSCHLTD) - 26 Dec 2026, 19:50 IST
+# Bosch Limited (BOSCHLTD) - 26 Dec 2026, 21:19 IST
 **Why it is on the watchlist:** Score 9.8: 3M +15%, 6M +37%, fundamentals +3, news +2
 
 ## Signal: **BUY**
-Score +5.0 (technical +3, fundamental +2, news +0 x1.5)  Confidence: low (no AI analysis)
+Score +6.5 (technical +3, fundamental +2, news +1 x1.5)  Confidence: low (no AI analysis)
 
 **Price:** Rs2900.0  | 1M +18.8% | 3M +20.9% | 1Y +62.3% | 3Y +172.1%
 **Yearly returns:** {'year_-1_to_-0': 62.3, 'year_-2_to_-1': 1.2}  | Max drawdown 3Y -33% | RSI 57
@@ -15,7 +15,7 @@ Bosch Limited engages in the manufacture and trading of automotive products in I
 **Valuation:** PE 3.102633 | P/B 1.1155922 | ROE 0.23295 | D/E 2.68 | Analyst target 2656.18
 
 ## New headlines this run (2)
-- [general] [MILESTONE GEARS LIMITED Share Price - Upstox](https://news.google.com/rss/articles/CBMib0FVX3lxTE9hMnFqVk9VZHowNzNucG1SNEJzNXRhSUh1X0lnU3JWWVp1b1pnVDdEaWVPLTYzd1gxN0RJS0hkUTNYdms2bHd0RldVZlBEemZkczR1R2R6UzJ6YkVMZ09jMFNicEFpeVBLdkdNbm9VWQ?oc=5) - Upstox
-- [general] [Top 5 AI Stocks To Buy In India December 2026 - Samco](https://news.google.com/rss/articles/CBMihAFBVV95cUxNd25Nc2NpMTZTeHN1djNmQXF0d0RQN0NXazJDZ3Uxb0J0aGJYMEtMalJqOFBWbzgxdjZQWlRlVDhlbWdtRFg5QzdHbVFCM0REZW5kRzFmdUszNTBndzBhMC1Rd1JhcmxYWVhlRGV2UloyTGgtbG5VUVVkenZkMjdhSUg4di0?oc=5) - Samco
+- [general] [Manipal Health Enterprises discloses 8.86% stake encumbrance - scanx.trade](https://news.google.com/rss/articles/CBMitwFBVV95cUxPejEyRk4ybW51SExrbnpKaDJCU181WjFtTlUtWm5HV3AxbkE5VzJYVHBkSE85YkpiWUwxZDdJbGNVRnR5MWU0bG14cXZTWjZBa3lFZXlfMUluU2FOYkFoaFhqQlVlQVRDdm5PSWJ2ZjJ6X0hqa213bnh6Qy1NQlM0a3phNUV2VmU4REJwaWlCNTc2VDNIVFJUVDFjYk43aHU1SnNnN0NEcXZjWWktMlJCUElMZHB0bzg?oc=5) - scanx.trade
+- [general] [ADROIT INDUSTRIES (I) LTD Share Price - Upstox](https://news.google.com/rss/articles/CBMib0FVX3lxTFBCdjhMUV9GdzRydHVua3ZQOVBSb3BLZU1LZjNfQVlaNTJYOENSLWVVQnNuN0k1MWZpTzFrQUtYM2hjZnIyM1JNMThYUGRpd2o5NmRPeXJ1UlltUm5laFhaNVJFTVhRMU5sR3Y2SG0tSQ?oc=5) - Upstox
 
 _Automated research, not financial advice._
