@@ -1,4 +1,4 @@
-# Bosch Limited (BOSCHLTD) - 26 Dec 2026, 21:19 IST
+# Bosch Limited (BOSCHLTD) - 26 Dec 2026, 23:44 IST
 **Why it is on the watchlist:** Score 9.8: 3M +15%, 6M +37%, fundamentals +3, news +2
 
 ## Signal: **BUY**
@@ -14,8 +14,6 @@ Bosch Limited engages in the manufacture and trading of automotive products in I
 **Management:** Mr. Sandeep  Nelamangala - Joint MD, President of Bosch Mobility India & Whole Time Executive Director; Mr. Guruprasad  Mudlapur - MD, CTO & Whole Time Executive Director; Ms. Karin Gabriele Gilges - Executive VP of Finance & Administration; Dr. Hueseyin  Oezmeral - Executive Vice President of Manufacturing & Quality; Mr. Raman Kumar Singh - Senior Vice President -HR; Chindal  Cheong - Vice President
 **Valuation:** PE 3.102633 | P/B 1.1155922 | ROE 0.23295 | D/E 2.68 | Analyst target 2656.18
 
-## New headlines this run (2)
-- [general] [Manipal Health Enterprises discloses 8.86% stake encumbrance - scanx.trade](https://news.google.com/rss/articles/CBMitwFBVV95cUxPejEyRk4ybW51SExrbnpKaDJCU181WjFtTlUtWm5HV3AxbkE5VzJYVHBkSE85YkpiWUwxZDdJbGNVRnR5MWU0bG14cXZTWjZBa3lFZXlfMUluU2FOYkFoaFhqQlVlQVRDdm5PSWJ2ZjJ6X0hqa213bnh6Qy1NQlM0a3phNUV2VmU4REJwaWlCNTc2VDNIVFJUVDFjYk43aHU1SnNnN0NEcXZjWWktMlJCUElMZHB0bzg?oc=5) - scanx.trade
-- [general] [ADROIT INDUSTRIES (I) LTD Share Price - Upstox](https://news.google.com/rss/articles/CBMib0FVX3lxTFBCdjhMUV9GdzRydHVua3ZQOVBSb3BLZU1LZjNfQVlaNTJYOENSLWVVQnNuN0k1MWZpTzFrQUtYM2hjZnIyM1JNMThYUGRpd2o5NmRPeXJ1UlltUm5laFhaNVJFTVhRMU5sR3Y2SG0tSQ?oc=5) - Upstox
+## New headlines this run (0)
 
 _Automated research, not financial advice._
