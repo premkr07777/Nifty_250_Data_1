@@ -1,8 +1,8 @@
-# Bosch Limited (BOSCHLTD) - 26 Dec 2026, 16:00 IST
+# Bosch Limited (BOSCHLTD) - 26 Dec 2026, 19:50 IST
 **Why it is on the watchlist:** Score 9.8: 3M +15%, 6M +37%, fundamentals +3, news +2
 
 ## Signal: **BUY**
-Score +6.5 (technical +3, fundamental +2, news +1 x1.5)  Confidence: low (no AI analysis)
+Score +5.0 (technical +3, fundamental +2, news +0 x1.5)  Confidence: low (no AI analysis)
 
 **Price:** Rs2900.0  | 1M +18.8% | 3M +20.9% | 1Y +62.3% | 3Y +172.1%
 **Yearly returns:** {'year_-1_to_-0': 62.3, 'year_-2_to_-1': 1.2}  | Max drawdown 3Y -33% | RSI 57
@@ -15,7 +15,7 @@ Bosch Limited engages in the manufacture and trading of automotive products in I
 **Valuation:** PE 3.102633 | P/B 1.1155922 | ROE 0.23295 | D/E 2.68 | Analyst target 2656.18
 
 ## New headlines this run (2)
-- [products] [Bosch Limited Bonus Issue: 3:1 Share Allotment Completed - Autocar Professional](https://news.google.com/rss/articles/CBMilwFBVV95cUxNRU9PaVVzRGpGTnVlNmtWc2NLeHJNMmx3N002NVBqSzBaLXUtVjVPNTl5bVVxS3ZWRlVscXhpT1BTcmNNRFU3LVVQVm01MFp0WDJ6ZmpYdjdhVTlFRTV0Nmo2RDFUTEQwa3RURG04NXVxNjlSMmpjaG5HM0JfbXg5MFczeE5feHAtUWdmRzRhd1N6M1FjbnVz0gGfAUFVX3lxTFBMQkE5WU0tZE9hUGhSc3dDbkpLMllZblJSbXJ2UGRBSkZZeUgzR3doR3BWb1FmWWdOa2lFbjhLc2haZVk2Z2tkRElqZ1E2RVdwVlN4Z09KdXBVYktreFR1NkxMUjNGMEFpU3BwY2tZREk5SVZHcGNoWXZnWXVodFNrSXp6SmdwTnA5Y3k4RHJncTdUVHFPLXpZTHN4MmZ2bw?oc=5) - Autocar Professional
-- [results] [Bosch Shareholders Approve Rs 16,700 Crore Related Party Transaction Limits, Stock Split and Bonus Issue - Autocar Professional](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVksxXzNwbjMxa01rSE5RZGRzSXA3NmV3aXQwTE5HWWF4VXZHR2I2Uy14bmE1SUN5RlZkNF9CakdmMjdFakl2NVM2RlNkaUVHZFpFS01xOEJoMjBwOXlEc3ZQYzRra2hrd1ZYa1M5TG5NMzRHcWdSS195cUItNkdNQmdjVVBHNDhsbFlTWmRxLUN2TG5WWEtMZkg4WDd2b3RCeXl4djdXUzl2cTJJRUNlZ2JubzRHRE5vTHgwY1BXMW02RG9kaE1sbnFGTFk3QlUyOTlTZ1FLa9IB3wFBVV95cUxOb1JsNnRiUGR6VDJ4UlQxY2ViaEI3aTlPeG9rYVZ2NUMybllMUl9sOEhrY2paVE9pbHBhazdkTWxobzZ4NHlXVDltTllrU2d6ZkpWV3I4Y2JRTTR2UVVUd2t0RE1JV2wzb2Q0YXJxZzdBaVRIYjc1N2FNSGRmSDRxTGVUc0VXM2dlTE5iOFpJanB4RXJ3NmNQa19HODVRWE9STnBjWkhFSTVuUi01SlFBUkRUN09EZkdqUzFXTXkyZTd0bFNWREtaVHNLVmJiVUJCZnRZMHgyWjlpZTYycVJn?oc=5) - Autocar Professional
+- [general] [MILESTONE GEARS LIMITED Share Price - Upstox](https://news.google.com/rss/articles/CBMib0FVX3lxTE9hMnFqVk9VZHowNzNucG1SNEJzNXRhSUh1X0lnU3JWWVp1b1pnVDdEaWVPLTYzd1gxN0RJS0hkUTNYdms2bHd0RldVZlBEemZkczR1R2R6UzJ6YkVMZ09jMFNicEFpeVBLdkdNbm9VWQ?oc=5) - Upstox
+- [general] [Top 5 AI Stocks To Buy In India December 2026 - Samco](https://news.google.com/rss/articles/CBMihAFBVV95cUxNd25Nc2NpMTZTeHN1djNmQXF0d0RQN0NXazJDZ3Uxb0J0aGJYMEtMalJqOFBWbzgxdjZQWlRlVDhlbWdtRFg5QzdHbVFCM0REZW5kRzFmdUszNTBndzBhMC1Rd1JhcmxYWVhlRGV2UloyTGgtbG5VUVVkenZkMjdhSUg4di0?oc=5) - Samco
 
 _Automated research, not financial advice._
