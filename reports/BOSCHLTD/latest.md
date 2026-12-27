@@ -1,8 +1,8 @@
-# Bosch Limited (BOSCHLTD) - 27 Dec 2026, 20:13 IST
+# Bosch Limited (BOSCHLTD) - 27 Dec 2026, 21:58 IST
 **Why it is on the watchlist:** Score 9.8: 3M +15%, 6M +37%, fundamentals +3, news +2
 
 ## Signal: **BUY**
-Score +8.0 (technical +3, fundamental +2, news +2 x1.5)  Confidence: low (no AI analysis)
+Score +6.5 (technical +3, fundamental +2, news +1 x1.5)  Confidence: low (no AI analysis)
 
 **Price:** Rs2900.0  | 1M +18.8% | 3M +20.9% | 1Y +62.3% | 3Y +172.1%
 **Yearly returns:** {'year_-1_to_-0': 62.3, 'year_-2_to_-1': 1.2}  | Max drawdown 3Y -33% | RSI 57

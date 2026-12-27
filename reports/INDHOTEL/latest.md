@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 27 Dec 2026, 20:13 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 27 Dec 2026, 21:58 IST
 **Why it is on the watchlist:** Score 6.8: 3M +19%, 6M +22%, fundamentals +3, news +0
 
 ## Signal: **BUY**
