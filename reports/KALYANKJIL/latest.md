@@ -1,4 +1,4 @@
-# Kalyan Jewellers India Limited (KALYANKJIL) - 27 Dec 2026, 12:59 IST
+# Kalyan Jewellers India Limited (KALYANKJIL) - 27 Dec 2026, 16:09 IST
 **Why it is on the watchlist:** Score 7.9: 3M +21%, 6M +85%, fundamentals +4, news +0
 
 ## Signal: **BUY**
@@ -14,8 +14,6 @@ Kalyan Jewellers India Limited, together with its subsidiaries, engages in the m
 **Management:** Mr. Sanjay  Raghuraman - Chief Executive Officer; Mr. Seetharama Iyer Thrikur Kalyanaraman - Founder, MD & Executive Director; Mr. V.  Swaminathan - Chief Financial Officer; Mr. Jishnu  Retnavilasam Gopinathan Nair - Company Secretary & Compliance Officer; Mr. Ramesh Trikkur Kalyanaraman - Whole-Time Director; Mr. Seetharam Trikkur Kalyanaraman - Whole-Time Director
 **Valuation:** PE 46.307297 | P/B 11.147546 | ROE 0.26738 | D/E 92.305 | Analyst target 827.7
 
-## New headlines this run (2)
-- [management_regulatory] [Kalyan Jewellers India Limited (KALYANKJIL.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LV2dEeXlvRnYtb2x3ZFEycHhxSFZET0xCSXNtY1BwV184SThxT0toRklhek9UbWQ3Ti0zRWh1bTZqaWRVcTVadTRjVy1vdWR1V2xKTDBsbTdlNktRanc?oc=5) - Yahoo! Finance Canada
-- [management_regulatory] [Titan Company Limited (TITAN.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zRlJqQXBHaTBsVmc5LVZDajFBZTVkYnlMZFlOeFZkMUlmZDNhZEtuaTFnQWMwVElfbGxyNFFFR1JxZUI5VkR1WndaOFhKN3FoV2VHeHhHYw?oc=5) - Yahoo! Finance Canada
+## New headlines this run (0)
 
 _Automated research, not financial advice._

@@ -1,4 +1,4 @@
-# Bosch Limited (BOSCHLTD) - 27 Dec 2026, 12:59 IST
+# Bosch Limited (BOSCHLTD) - 27 Dec 2026, 16:09 IST
 **Why it is on the watchlist:** Score 9.8: 3M +15%, 6M +37%, fundamentals +3, news +2
 
 ## Signal: **BUY**
@@ -14,9 +14,6 @@ Bosch Limited engages in the manufacture and trading of automotive products in I
 **Management:** Mr. Sandeep  Nelamangala - Joint MD, President of Bosch Mobility India & Whole Time Executive Director; Mr. Guruprasad  Mudlapur - MD, CTO & Whole Time Executive Director; Ms. Karin Gabriele Gilges - Executive VP of Finance & Administration; Dr. Hueseyin  Oezmeral - Executive Vice President of Manufacturing & Quality; Mr. Raman Kumar Singh - Senior Vice President -HR; Chindal  Cheong - Vice President
 **Valuation:** PE 3.102633 | P/B 1.1155922 | ROE 0.23295 | D/E 2.68 | Analyst target 2656.18
 
-## New headlines this run (3)
-- [deals] [Bosch Limited (BOSCHLTD.BO) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1weGp1VnhBd05hNGFwNU1NN3lLU3BkTkZoNDdoVmd5Q3BLTXlFcmZnMEx3QWFyOHNXMkhfbkhTVDVfRFlER3Z2M1VDU21Qekc3blFnZXlSeFhrMUU?oc=5) - Yahoo! Finance Canada
-- [deals] [Bosch Stock Price Forecast. Should You Buy BOSCHLTD.NS? - StockInvest.us](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TcE44Q3FyYUo0Wm9JT2t2Zm16SEs0QUtsbEd3Z3VBeW9FVHItVGRnM2hJZUdpVEduNzlRN3ZlTG5uRGRfNWlZU28yVm5uaEszekE?oc=5) - StockInvest.us
-- [products] [Bosch Limited Market Cap – NSE:BOSCHLTD - TradingView](https://news.google.com/rss/articles/CBMie0FVX3lxTE9UTDBZVlpNaDh0ckF5ODVOQTlzc0dyUWx5b1IxOFI5X0VLUy1kTGJ3VWtvUUpKYmFtYWZSSHFYbGt2V0JqVW5Mb1ppYkRJVmRuN0U1Zm14cFNtZnU4MVNhcFBJOHo4SkV4eWNyXzEzMGdubF9XOUFKUFZUSQ?oc=5) - TradingView
+## New headlines this run (0)
 
 _Automated research, not financial advice._
