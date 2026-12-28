@@ -1,4 +1,4 @@
-# Hindustan Aeronautics Limited (HAL) - 29 Dec 2026, 01:45 IST
+# Hindustan Aeronautics Limited (HAL) - 29 Dec 2026, 04:56 IST
 **Why it is on the watchlist:** Score 8.3: 3M +19%, 6M +28%, fundamentals +3, news +1
 
 ## Signal: **HOLD**
