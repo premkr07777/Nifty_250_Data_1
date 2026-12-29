@@ -1,12 +1,12 @@
-# Billionbrains Garage Ventures Limited (GROWW) - 29 Dec 2026, 22:58 IST
+# Billionbrains Garage Ventures Limited (GROWW) - 30 Dec 2026, 02:23 IST
 **Why it is on the watchlist:** Score 6.8: 3M +24%, 6M +19%, fundamentals +3, news +0
 
-## Signal: **BUY**
-Score +4.5 (technical +3, fundamental +3, news -1 x1.5)  Confidence: low (no AI analysis)
+## Signal: **HOLD**
+Score -1.5 (technical -3, fundamental +3, news -1 x1.5)  Confidence: low (no AI analysis)
 
-**Price:** Rs245.31  | 1M +9.3% | 3M +31.1% | 1Y +52.5% | 3Y +78.2%
-**Yearly returns:** {'year_-1_to_-0': 52.5}  | Max drawdown 3Y -24% | RSI 59
-**Trend:** price above 200-DMA; 52W range Rs149-246
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan}  | Max drawdown 3Y -24% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs149-246
 
 ## Company
 Billionbrains Garage Ventures Limited develops a direct-to-customer digital investment platform that provides wealth creation opportunities through multiple financial products and services in India. Its platform Groww, allows users to invest in and trade stocks, including cash, intraday, and IPO; equity and commodity derivatives; bonds; mutual funds; margin trading facility; exchange traded funds; personal loans, loan against securities; and other products. The company also offers Groww Lite, a secure, lightweight, web-based trading platform accessible on both desktop and mobile browsers; as well as Groww Charts, a mobile charting platform that helps users trade smarter. In addition, it provides content, such as financial literacy resources, news, and information through Groww Digest, blogs and newsletters. Billionbrains Garage Ventures Limited was founded in 2016 and is based in Bengaluru, India.
