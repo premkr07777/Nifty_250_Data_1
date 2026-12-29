@@ -1,4 +1,4 @@
-# Hindustan Aeronautics Limited (HAL) - 29 Dec 2026, 21:23 IST
+# Hindustan Aeronautics Limited (HAL) - 29 Dec 2026, 22:58 IST
 **Why it is on the watchlist:** Score 8.3: 3M +19%, 6M +28%, fundamentals +3, news +1
 
 ## Signal: **BUY**
@@ -14,9 +14,7 @@ Hindustan Aeronautics Limited engages in the design, development, manufacture, r
 **Management:** Mr. Ravi  Kota - Chairman & MD; Dr. Barenya  Senapati - CFO, Director of Finance & Director; Mr. Shailesh  Bansal - Company Secretary & Compliance Officer; Mr. M.G.  Balasubrahmanya - Director of HR & Whole Time Director; Mr. P. B. Rangarao - Director of Operations & Additional Director; Ms. Nirmala  S - Executive Director (Tech) and Chief Designer of RWR&DC
 **Valuation:** PE 38.030132 | P/B 8.287843 | ROE 0.23639 | D/E 0.023 | Analyst target 5835.769
 
-## New headlines this run (3)
-- [general] [HAL Management Change: GM Sandip Barman Superannuation - Kalkine India](https://news.google.com/rss/articles/CBMivAFBVV95cUxQT1duZkl1aGxsSm40bDFhelpLZ3VLcms2NFZZLV9JTzF3dkdfTGllMm5pOHpXc1JKMFgxVnhBWkkzUk1vbGpkWTdvbkJoWHd0WlA0TkJxanR5eWJ2VC1idXNXSDFZbkR0VVE3ZnFNWWctbkhRbTJNTWxxVEk1RWdLU2I0elZzVWxHaDdaN3pZVlFTcHRHTXNITUV1dXBQdjRyMk1xMlZCcGl4VmFHNjBHN2F6ZDF4VS1EZjJ1RA?oc=5) - Kalkine India
-- [deals] [India GE F414 Engine Deal Costs Double to $22 Million - Times of Islamabad](https://news.google.com/rss/articles/CBMimAFBVV95cUxNX19VdVJZc0ZqSno0UFhVN1dzRzhpUUVVdmo4OTlkZTJhZUZxWUVwS2xfUzUwcHphLUZBaDRGNVFWQWg5TkRrQlhGZGVMajBMLWxneHEtVEJFOTJQbUFGWURTdzlROGpwOU1RellLX000allsWXhqRWY2Q2NsRTd3S053WUJ1NzRSZ3JFZGtQX3FLTldsaWZoMw?oc=5) - Times of Islamabad
-- [products] [HAL marks 87 years of aerospace excellence and innovation - Whispers in the Corridors](https://news.google.com/rss/articles/CBMingFBVV95cUxQdFcxc2lsMC1GRjZhdjEwMmVfWEE2OUY1ZWUtdXpuYXZuUkltYXFSTWt0MVhEVk5abXNld0JTSVQzaC1acHh3YnFONkFqaWxfLUYzM0N0cW9Yb2FNTUNHUkF2Ung4TEVVMXl5dGp6dGszR3ZkLWt2OHpSelhGVGVGWnlEYlVXWkdyRFdXVGFzSjhCdEJDRG1SXzRzSnBWZw?oc=5) - Whispers in the Corridors
+## New headlines this run (1)
+- [products] [India clears Tejas Mk1A fighters for induction; Chinese expert flags technology and production challenges - Global Times](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSR0x6Sk5LVjRCd0NmdzY1MVZhanFXTmxDckl5NXFhcHpuMGdzVXBvYlZUQm1ORjNHalZJYm9nNkp3UWpmTWRJaVdwRjgwTTlEZlJwOXpDcjVZbnh0YXIxRl9B?oc=5) - Global Times
 
 _Automated research, not financial advice._

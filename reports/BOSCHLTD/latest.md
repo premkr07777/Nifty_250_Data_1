@@ -1,4 +1,4 @@
-# Bosch Limited (BOSCHLTD) - 29 Dec 2026, 21:23 IST
+# Bosch Limited (BOSCHLTD) - 29 Dec 2026, 22:58 IST
 **Why it is on the watchlist:** Score 9.8: 3M +15%, 6M +37%, fundamentals +3, news +2
 
 ## Signal: **BUY**
@@ -14,7 +14,6 @@ Bosch Limited engages in the manufacture and trading of automotive products in I
 **Management:** Mr. Sandeep  Nelamangala - Joint MD, President of Bosch Mobility India & Whole Time Executive Director; Mr. Guruprasad  Mudlapur - MD, CTO & Whole Time Executive Director; Ms. Karin Gabriele Gilges - Executive VP of Finance & Administration; Dr. Hueseyin  Oezmeral - Executive Vice President of Manufacturing & Quality; Mr. Raman Kumar Singh - Senior Vice President -HR; Chindal  Cheong - Vice President
 **Valuation:** PE 59.918682 | P/B 21.542439 | ROE 0.23295 | D/E 2.68 | Analyst target 2656.18
 
-## New headlines this run (1)
-- [general] [Bosch Pays Rs 57.75 Crore to 231 Temporary Workers After Bombay HC Order - Autocar Professional](https://news.google.com/rss/articles/CBMirgFBVV95cUxNM0tQbU9jTHZhbTY3NUtmaUI3ZHk0YmFCMF9BanI1YVZPWlN1ck5qZ1B5OF9FQnY5Y2FPeEU2cWlRbVhfQWdUdTlVMk5ZUmt3QUxpS2ozZzF0TnBQQTNyV2p0UUl6NEJpdzJmUXNiam5RRW5lVWFGdkt6aEVYNTZ0a1VEdVc3MWd6WlZMbEdKbXJyMmZUV0NBcjd3WlJ1MGw1ZUpSYS12czFDY0k4MXfSAbYBQVVfeXFMTk9JUDdWYkFDVDVQeFY5WlNUeHJyWTBWVjluSDlXenA1NGRRVVB2clFuenBnR1FfV0RNdXZBVm53UzlBem96cmYybWRwSHFvVHJlQ2JkRTNEWUl5T1lLNm0yOXQ2QjhlLVd6cjhWTXoyektIT2JleUptOE9jOEJwcE9PRUU3VTdXX3g5YmxsV3FHMWxWNzlqcFktaDlGR2hINjhMQWN2ejd1Rjc5WE9sMUlnQ3FQWkE?oc=5) - Autocar Professional
+## New headlines this run (0)
 
 _Automated research, not financial advice._
