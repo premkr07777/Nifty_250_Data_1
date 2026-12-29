@@ -1,4 +1,4 @@
-# Bosch Limited (BOSCHLTD) - 29 Dec 2026, 17:00 IST
+# Bosch Limited (BOSCHLTD) - 29 Dec 2026, 21:23 IST
 **Why it is on the watchlist:** Score 9.8: 3M +15%, 6M +37%, fundamentals +3, news +2
 
 ## Signal: **BUY**
@@ -15,6 +15,6 @@ Bosch Limited engages in the manufacture and trading of automotive products in I
 **Valuation:** PE 59.918682 | P/B 21.542439 | ROE 0.23295 | D/E 2.68 | Analyst target 2656.18
 
 ## New headlines this run (1)
-- [management_regulatory] [Bosch Limited BOSCHLTD Bombay High Court Order Rs 57.75 Crore - Kalkine India](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNkFrRkg2c2hTN2JUb291Qk5HaktGRnAzanpnMW9SVTJXeEJJU3ktTFhRY29yemVDMkhpZTFFb2djbnFPMEJRS3lmbWQyb3c5c1g3LXdyRmJSWm5HenZWcnVYZWVUNVVOdEp1NEJRM3dacEIyVnAxcHdQaHQ4VTZQWE1hdUw3dG9yQ3BQZTNhT0dRUERVYnhmSDIwSThIQkpfWHlTSGxmWkRKd2p4YkZOOU9pNC1ZRDNvWmpLMnpiekFDVEJmUEZHSg?oc=5) - Kalkine India
+- [general] [Bosch Pays Rs 57.75 Crore to 231 Temporary Workers After Bombay HC Order - Autocar Professional](https://news.google.com/rss/articles/CBMirgFBVV95cUxNM0tQbU9jTHZhbTY3NUtmaUI3ZHk0YmFCMF9BanI1YVZPWlN1ck5qZ1B5OF9FQnY5Y2FPeEU2cWlRbVhfQWdUdTlVMk5ZUmt3QUxpS2ozZzF0TnBQQTNyV2p0UUl6NEJpdzJmUXNiam5RRW5lVWFGdkt6aEVYNTZ0a1VEdVc3MWd6WlZMbEdKbXJyMmZUV0NBcjd3WlJ1MGw1ZUpSYS12czFDY0k4MXfSAbYBQVVfeXFMTk9JUDdWYkFDVDVQeFY5WlNUeHJyWTBWVjluSDlXenA1NGRRVVB2clFuenBnR1FfV0RNdXZBVm53UzlBem96cmYybWRwSHFvVHJlQ2JkRTNEWUl5T1lLNm0yOXQ2QjhlLVd6cjhWTXoyektIT2JleUptOE9jOEJwcE9PRUU3VTdXX3g5YmxsV3FHMWxWNzlqcFktaDlGR2hINjhMQWN2ejd1Rjc5WE9sMUlnQ3FQWkE?oc=5) - Autocar Professional
 
 _Automated research, not financial advice._
