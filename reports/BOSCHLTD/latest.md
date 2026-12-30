@@ -1,4 +1,4 @@
-# Bosch Limited (BOSCHLTD) - 30 Dec 2026, 16:38 IST
+# Bosch Limited (BOSCHLTD) - 30 Dec 2026, 20:52 IST
 **Why it is on the watchlist:** Score 9.8: 3M +15%, 6M +37%, fundamentals +3, news +2
 
 ## Signal: **BUY**
@@ -14,8 +14,7 @@ Bosch Limited engages in the manufacture and trading of automotive products in I
 **Management:** Mr. Sandeep  Nelamangala - Joint MD, President of Bosch Mobility India & Whole Time Executive Director; Mr. Guruprasad  Mudlapur - MD, CTO & Whole Time Executive Director; Ms. Karin Gabriele Gilges - Executive VP of Finance & Administration; Dr. Hueseyin  Oezmeral - Executive Vice President of Manufacturing & Quality; Mr. Raman Kumar Singh - Senior Vice President -HR; Chindal  Cheong - Vice President
 **Valuation:** PE 60.02568 | P/B 21.580908 | ROE 0.23295 | D/E 2.68 | Analyst target 2656.18
 
-## New headlines this run (2)
-- [general] [Bosch Limited (NSE:BOSCHLTD) Discloses Bombay High Court Order on Compensation to 231 New Entrant Temporary Workmen - Kalkine India](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVTNTdEJWQXJpQl9GSVBYQ29OUTVlVGU2d0JjMWd3dVZaYlhkc21kUmJVLUhpT1dfMlhIT1RKWl81a3hnUFFkZ0h1NEpLQl9jSDZ1UURpUEQyaWp5bUpwMTlMVGhkSGxEMTRadFR0V2F0ekFGcnVtWVlES2U4NVduX01XSmVEUWxUaGktZ3NZWFl4ZU9GQkpUMjUxMllZdVMzdGxYVUhDNjQxRnFZVTNaaFBhMWNRUEc5LThFYk9XTWJMUTRab21ZdmZrb1F1di1mNTNNbktGR2FkNDktbGY0?oc=5) - Kalkine India
-- [deals] [Bosch Pays Rs 57.75 Cr To 231 Workers After Bombay HC Order - TradingView](https://news.google.com/rss/articles/CBMitwFBVV95cUxQNUJQZTU1c2h1bUY0VFhtVlRQRThZckFLeU93cndqckhkZ0RaXzBDMklYT0NFNi03Xy1OVGpZMENnS05sQ01ydnp1cTc3ekhDNl9pWFZaWTltaVdyakEyby0zbFplTHpMZ1RYbzg5dGdJMmRuNTJVM2FkNGVsMnUwM0lfX0NJQjJSVGFQNzFkT2hhYWFOb0VycHQydWpUMEF6Z0g2LVZPVGxvYlBOZVdnYzdDVGlCWXM?oc=5) - TradingView
+## New headlines this run (1)
+- [general] [KHERIA AUTOCOMP LIMITED Share Price - Upstox](https://news.google.com/rss/articles/CBMib0FVX3lxTE1hU0ZJbEpMZUN6YjF3T3pydkEySEsweDdsSEUxQ3hmVFZxWU1IbjI5U0RfcmFnbjNLcTRYaGlrOEVWb2o2cW1OUHB1UG5CYXNOc0FqbHU0Wk9ESU9TTW5TQzQ0RGNDNl9LOHo1emtHVQ?oc=5) - Upstox
 
 _Automated research, not financial advice._

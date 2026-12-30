@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 30 Dec 2026, 16:38 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 30 Dec 2026, 20:52 IST
 **Why it is on the watchlist:** Score 6.8: 3M +19%, 6M +22%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,8 +14,7 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Management:** Mr. Puneet  Chhatwal - MD, CEO & Executive Director; Mr. Ankur  Dalwani - Executive VP & CFO; Mr. Rajendra  Misra - Executive VP & General Counsel; Ms. Melisa  Alva - Senior VP, Compliance Officer & Company Secretary; Ms. Deepika  Rao - Executive Vice President of Select Service Business & Corporate Communications; Mr. Prabhat S. Verma - Chief People Officer
 **Valuation:** PE 58.40309 | P/B 9.464973 | ROE 0.16541 | D/E 22.018 | Analyst target 905.5714
 
-## New headlines this run (2)
-- [general] [IHCL Signs A Tree Of Life Resort In Kunkeshwar, Sindhudurg - HospiBuz](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUF9BaVI1ZHgtN25OZWpVWXNkVzZWUUdHbjhVUFZlckR1LXMzbTZ1Z1FDY2d5RUJnZXNlOWhreFFMWDBZU0x1UlNteXcxMTZvMjBnTTl5eEw3aHQxVnIySEk1VUliU3BVVnpOMkc2QzVMU2xINWdacFpUODB6RWJodHZ5S2lheHdpRFp4aFQtdHB0QnBiRXBabnFvNmlaUEVLOEF2T0MzaEs?oc=5) - HospiBuz
-- [results] [Accor SA (AC.PA) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLd2ptVHBybHhLVF8wQ1NOdURrT3A0LWJCVkxnc2hyUC1sVUc5RzNIQzV1V1hBenJuLUJ1N29qYkRQaWtRNjVkVjNfN3lpRUo0M1FF?oc=5) - Yahoo! Finance Canada
+## New headlines this run (1)
+- [deals] [ITC Hotels (NSEI:ITCHOTELS) - Stock Analysis - Simply Wall St](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb2NBcTJBNXI1eHJsWVlWc2tFdDI4ZWltcXFjbFR0NFRPOEhMU2IyVXFHOVlMZ1BIcUtHeTlpLVNGOEdWTi00UUUyMTduREZ3SHVZeFJ1WFZmeTA5cmc1bVQ5djFDTVBFV2V3ejF3NlAwcVEyNFhHN1l5OGM2RVlTbzhmZXVYS29C?oc=5) - Simply Wall St
 
 _Automated research, not financial advice._

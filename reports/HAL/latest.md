@@ -1,4 +1,4 @@
-# Hindustan Aeronautics Limited (HAL) - 30 Dec 2026, 16:38 IST
+# Hindustan Aeronautics Limited (HAL) - 30 Dec 2026, 20:52 IST
 **Why it is on the watchlist:** Score 8.3: 3M +19%, 6M +28%, fundamentals +3, news +1
 
 ## Signal: **BUY**
@@ -14,7 +14,8 @@ Hindustan Aeronautics Limited engages in the design, development, manufacture, r
 **Management:** Mr. Ravi  Kota - Chairman & MD; Dr. Barenya  Senapati - CFO, Director of Finance & Director; Mr. Shailesh  Bansal - Company Secretary & Compliance Officer; Mr. M.G.  Balasubrahmanya - Director of HR & Whole Time Director; Mr. P. B. Rangarao - Director of Operations & Additional Director; Ms. Nirmala  S - Executive Director (Tech) and Chief Designer of RWR&DC
 **Valuation:** PE 36.603657 | P/B 7.976973 | ROE 0.23639 | D/E 0.023 | Analyst target 5835.769
 
-## New headlines this run (1)
-- [deals] [India Defence Market Size, Forecast Report to 2035 - Spherical Insights](https://news.google.com/rss/articles/CBMigwJBVV95cUxNN3Nycjgwb1B1Q0QxVjV2ZkVzc1ROcURhd2RnNVF5TFY3Q3ZUTm5fWEE2T21TQ0VFZEJabEdVS3RtanRpNGVDTEI5cHE3ZWZzWnFkT1Y3blJTMHQzZUlrYjcwMWdyeXJmdHJwcnk4QnNpQ2F5TWE1OW1kZ2xta01jMlJKNGsybU5TYlFpVG9IcVVFSTFFYVEyS0xFcmp5TmRjNmRxMWpacUlzOVN0TVZSYW5VZUEteGNyaDFlU29yUkJXOUVuUGhzRlVIY1M3TWJVT0lBY0hpOVdfd05tcXNVQUF0a3lWY2haY3VsTWliNk5MeV9IbzVydXNZYW9jeHI2cTh3?oc=5) - Spherical Insights
+## New headlines this run (2)
+- [deals] [Amca deal puts private industry in cockpit, focus on aircraft ecosystem - Business Standard](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQOEdVcjFfQk1CSURfUTlpY1RUZWlnaDFPdUVhd3hDODU1ZXZNYUtLVERoNU1KYmxJdm9vWTV1NmR2ZE5nc2Zyb3JMU3NjcHJ3bXFLZFZYWHdmd1JXOWtsZEY4TGsyY3h2UDd1ZzU5bUlOYVlhT2VHb1RuV0dOWXd6ckhrT2YyVGR5ZWZ5SXo0M0VtSGdPUHl4T1FubGVpRnBzVkN3MDJWY29wVTJaOFFGSU5uWEFsZDlIa1pNSi1xVkFINDVqN0hKTDg1ekhhSGMyQ3BDVmJ1X0pjVThmUDhVdFZwNDhYMC1YYnBhdzA3NVNMbEoxRnc?oc=5) - Business Standard
+- [products] [Air Ayodhya plans ₹500 crore investment over five years to expand regional aviation - ET Infra](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNnZoWWJkdkI1N1ktaWV0TlJFNnFWOWVlSXVmamNQY1Z2cnZfYjZlUTRvMmVGWVdPOUk3VEdLZmNwNElvUWNaUkJaUk1RSWNNb1AxbFpMMW5ycTVrdEtTalJycndVa1lZczJyRWVnNnJLN25qZkpaeTE1c2E5YThRWTFFZWExa3FrVTk2cERSOURKYW9JUmlJWFR2M2dJZ0h4LUx4OW5NdkFwTkxqa0pYRmx2bFAxVHhBM2xIbVQ4QWlMcnhSUDBwOVJzR3hzTkNOLVVmWUVLTDZRcTJXUDE4Tm5iY9IB6AFBVV95cUxQWmpLM0RzZ0xGLUZIUHlhdURLeDVfY3daMTk2QkVjekhiY1gtWjVJY1FDRmV2QVhnREpxVTNOZGd1WlMxQmtSQTNvUXJYVi1SQW5Ed3Eya3oxaDRHenlEb1Z0YkJ3cGJzVWhNRWZ6bTdGRHMtYXdLcTFRaGx4U2VVRzNzN3FJeXVDQlItclBaazZET28wcjM0MC1PelMtckx6UGdWZTlvQ3MyVEJ6THRXNWhUVDN0UGRVb3M0Z1MtcktkbDdQRzRxbGRuYTdRVWJob0J0ekhUZm94SXpsRTBaQ051aG4tQUQy?oc=5) - ET Infra
 
 _Automated research, not financial advice._
