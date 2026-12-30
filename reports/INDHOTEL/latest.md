@@ -1,12 +1,12 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 30 Dec 2026, 22:43 IST
-**Why it is on the watchlist:** Score 6.8: 3M +19%, 6M +22%, fundamentals +3, news +0
+# The Indian Hotels Company Limited (INDHOTEL) - 31 Dec 2026, 01:50 IST
+**Why it is on the watchlist:** Score 6.9: 3M +25%, 6M +29%, fundamentals +3, news +0
 
-## Signal: **BUY**
-Score +6.0 (technical +3, fundamental +3, news +0 x1.5)  Confidence: low (no AI analysis)
+## Signal: **HOLD**
+Score +0.0 (technical -3, fundamental +3, news +0 x1.5)  Confidence: low (no AI analysis)
 
-**Price:** Rs907.0  | 1M -1.2% | 3M +27.6% | 1Y +23.1% | 3Y +109.1%
-**Yearly returns:** {'year_-1_to_-0': 23.1, 'year_-2_to_-1': -16.7}  | Max drawdown 3Y -36% | RSI 45
-**Trend:** price above 200-DMA; 52W range Rs568-921
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': -16.7}  | Max drawdown 3Y -36% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs568-921
 
 ## Company
 The Indian Hotels Company Limited, together with its subsidiaries, owns, operates, and manages hotels, palaces and resorts in India and internationally. It operates through two segments: Hotel Services and Air and Institutional Catering. The company operates hotels under the Taj, Claridges Collection, SeleQtions, Atmanan, Brij, Tajsats, GATEWAY, Vivanta, Ginger, Tree of Life, amã Stays & Trails, Qmin, and Taj Sats brand names. It also provides trails, stays, restaurants, bars, clubs, spas, salons, food and beverages, and boutique services. The Indian Hotels Company Limited was founded in 1868 and is headquartered in Mumbai, India.
