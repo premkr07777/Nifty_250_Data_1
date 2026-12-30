@@ -1,4 +1,4 @@
-# Billionbrains Garage Ventures Limited (GROWW) - 30 Dec 2026, 20:52 IST
+# Billionbrains Garage Ventures Limited (GROWW) - 30 Dec 2026, 22:43 IST
 **Why it is on the watchlist:** Score 6.8: 3M +24%, 6M +19%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,6 +14,7 @@ Billionbrains Garage Ventures Limited develops a direct-to-customer digital inve
 **Management:** Mr. Lalit  Keshre - CEO & Whole Time Director; Mr. Ishan  Bansal - CFO & Whole-Time Director; Mr. Harsh  Jain - COO & Whole-Time Director; Mr. Neeraj  Singh - CTO & Whole-Time Director; Kunalraj Singh Chhabra - Head of Investor Relations; Mr. Ashutosh Ashok Naik - Chief Compliance Officer
 **Valuation:** PE 59.317757 | P/B 13.611409 | ROE 0.28331 | D/E 0.661 | Analyst target 241.66667
 
-## New headlines this run (0)
+## New headlines this run (1)
+- [results] [PNB Gilts Ltd. (PNBGILTS.BO) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMia0FVX3lxTE8yTy1qcmdZUW1Mb2JwWTdXZWM2ZzNtTWFTOVo3dFo2djBFSnpDWHI2Ym5KVjhVTm56VnpNU0NIZUZIU25SeDV6SzNsOEwxUWNlRXlITU1pLVRlTU9ZV0ZHYzZIV1pCcjVsRDJR?oc=5) - Yahoo! Finance Canada
 
 _Automated research, not financial advice._
