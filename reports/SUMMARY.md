@@ -1,11 +1,11 @@
-# Summary - 30 Dec 2026, 02:23 IST
+# Summary - 30 Dec 2026, 13:38 IST
 
 Ranked best -> weakest:
 
 | symbol     |   price | signal   | action   |   score |   new |
 |:-----------|--------:|:---------|:---------|--------:|------:|
-| BOSCHLTD   |     nan | BUY      | BUY      |     3   |     0 |
-| HAL        |     nan | HOLD     | HOLD     |     1.5 |     1 |
-| KALYANKJIL |     nan | HOLD     | HOLD     |     0   |     0 |
-| INDHOTEL   |     nan | HOLD     | HOLD     |     0   |     0 |
-| GROWW      |     nan | HOLD     | HOLD     |    -1.5 |     0 |
+| BOSCHLTD   | 2815    | BUY      | BUY      |     8   |     2 |
+| HAL        | 5409.5  | BUY      | BUY      |     7.5 |     3 |
+| KALYANKJIL |  722.65 | BUY      | BUY      |     7   |     0 |
+| GROWW      |  241.21 | BUY      | BUY      |     6   |     0 |
+| INDHOTEL   |  919.85 | BUY      | BUY      |     6   |     3 |
