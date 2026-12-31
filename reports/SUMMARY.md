@@ -1,11 +1,11 @@
-# Summary - 31 Dec 2026, 01:50 IST
+# Summary - 31 Dec 2026, 13:40 IST
 
 Ranked best -> weakest:
 
 | symbol     |   price | signal   | action   |   score |   new |
 |:-----------|--------:|:---------|:---------|--------:|------:|
-| KALYANKJIL |     nan | HOLD     | HOLD     |       0 |     0 |
-| ANTHEM     |     nan | HOLD     | HOLD     |       0 |     4 |
-| INDHOTEL   |     nan | HOLD     | HOLD     |       0 |     0 |
-| GROWW      |     nan | HOLD     | HOLD     |       0 |     2 |
-| MCX        |     nan | HOLD     | HOLD     |       0 |     8 |
+| KALYANKJIL |  691.05 | BUY      | BUY      |       7 |     1 |
+| ANTHEM     | 1060    | BUY      | BUY      |       6 |     0 |
+| INDHOTEL   |  916.65 | BUY      | BUY      |       6 |     0 |
+| GROWW      |  246.57 | BUY      | BUY      |       6 |     1 |
+| MCX        | 3900.8  | BUY      | BUY      |       6 |     2 |
