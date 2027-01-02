@@ -1,4 +1,4 @@
-# Summary - 02 Jan 2027, 20:13 IST
+# Summary - 02 Jan 2027, 21:59 IST
 
 Ranked best -> weakest:
 
@@ -8,4 +8,4 @@ Ranked best -> weakest:
 | ANTHEM     | 1041.1  | BUY      | BUY      |       6 |     0 |
 | INDHOTEL   |  911    | BUY      | BUY      |       6 |     0 |
 | GROWW      |  248.95 | BUY      | BUY      |       6 |     0 |
-| MCX        | 4023    | BUY      | BUY      |       6 |     1 |
+| MCX        | 4023    | BUY      | BUY      |       6 |     0 |

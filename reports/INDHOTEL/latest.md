@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 02 Jan 2027, 20:13 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 02 Jan 2027, 21:59 IST
 **Why it is on the watchlist:** Score 6.9: 3M +25%, 6M +29%, fundamentals +3, news +0
 
 ## Signal: **BUY**

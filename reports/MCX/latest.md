@@ -1,4 +1,4 @@
-# Multi Commodity Exchange of India Limited (MCX) - 02 Jan 2027, 20:13 IST
+# Multi Commodity Exchange of India Limited (MCX) - 02 Jan 2027, 21:59 IST
 **Why it is on the watchlist:** Score 6.8: 3M +16%, 6M +33%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,7 +14,6 @@ Multi Commodity Exchange of India Limited, a commodity derivatives exchange, pro
 **Management:** Ms. Praveena  Rai - MD, CEO & Director; Mr. Chandresh  Shah - Chief Financial Officer; Mr. Sunil Gianchand Batra - Chief Technology Officer; Mr. Manoj  Jain - Executive Director of Regulatory, Compliance, Risk Management & Investor Grievances & Director; Ms. Kavita  Shrivastav - Chief Human Resources Officer; Mr. Dalvani Ganapathi Praveen - Chief Risk Officer
 **Valuation:** PE 69.397964 | P/B 20.578321 | ROE 0.44389 | D/E 0.182 | Analyst target 4110.0
 
-## New headlines this run (1)
-- [management_regulatory] [Axis Max Life Midcap Momentum Idx (0P0001SJQC.BO) Holdings - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiakFVX3lxTE5lWWo3ZW14Q0VwWHlJd2RETG9HQXRXenRndEpDWVh4Z1NDcHh0cm9mZkNmSjNpbl9yVTFySFhvamxJRkFoZERzNVNoVHFuODh2MXVUN3JfWnM1cjhQOFlGbGVoYjBRd1ZTRHc?oc=5) - Yahoo! Finance Canada
+## New headlines this run (0)
 
 _Automated research, not financial advice._
