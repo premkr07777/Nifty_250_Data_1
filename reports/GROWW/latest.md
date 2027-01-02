@@ -1,4 +1,4 @@
-# Billionbrains Garage Ventures Limited (GROWW) - 02 Jan 2027, 16:14 IST
+# Billionbrains Garage Ventures Limited (GROWW) - 02 Jan 2027, 20:13 IST
 **Why it is on the watchlist:** Score 6.9: 3M +31%, 6M +21%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -14,7 +14,6 @@ Billionbrains Garage Ventures Limited develops a direct-to-customer digital inve
 **Management:** Mr. Lalit  Keshre - CEO & Whole Time Director; Mr. Ishan  Bansal - CFO & Whole-Time Director; Mr. Harsh  Jain - COO & Whole-Time Director; Mr. Neeraj  Singh - CTO & Whole-Time Director; Kunalraj Singh Chhabra - Head of Investor Relations; Mr. Ashutosh Ashok Naik - Chief Compliance Officer
 **Valuation:** PE 58.165886 | P/B 13.347094 | ROE 0.28331 | D/E 0.661 | Analyst target 241.66667
 
-## New headlines this run (1)
-- [deals] [NSE to introduce F&O contracts on seven individual securities from December 30 - ANI News](https://news.google.com/rss/articles/CBMizAFBVV95cUxPV1FVRld5TS1INTNVYnlvb18zWkMyNTExblFXbDVOQkE2RFpKb3c2cDNCZFJ3X0d2c2o5YVZoc0JaUG5FNW9PNGwyM0FXVnB6OTFrWnJCcnBnOTRZX2t0Mi1rTFY4T25aOVFQX0QzX29SOFVFM0lnZWk3YWdkUVp5UjRoMUhIeXZsVEdqcFZNcmFJWkhRcmREUXhRRThtX2RzYk95Rl9NaEFSLXgxWFNWSFhYX2wzbTZIM2hzLWdSUDQ2MUU1VDN3cXlIVXo?oc=5) - ANI News
+## New headlines this run (0)
 
 _Automated research, not financial advice._
