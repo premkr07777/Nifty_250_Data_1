@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 02 Jan 2027, 02:26 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 02 Jan 2027, 13:28 IST
 **Why it is on the watchlist:** Score 6.9: 3M +25%, 6M +29%, fundamentals +3, news +0
 
 ## Signal: **HOLD**
@@ -14,7 +14,6 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Management:** Mr. Puneet  Chhatwal - MD, CEO & Executive Director; Mr. Ankur  Dalwani - Executive VP & CFO; Mr. Rajendra  Misra - Executive VP & General Counsel; Ms. Melisa  Alva - Senior VP, Compliance Officer & Company Secretary; Ms. Deepika  Rao - Executive Vice President of Select Service Business & Corporate Communications; Mr. Prabhat S. Verma - Chief People Officer
 **Valuation:** PE 58.660656 | P/B 9.506715 | ROE 0.16541 | D/E 22.018 | Analyst target 905.5714
 
-## New headlines this run (1)
-- [general] [ORAVEL STAYS LIMITED (PRISMOYO.NS) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMia0FVX3lxTE9wbnpUMTF1MC1kMnNKNVBCTE9jTTRiQ2dWS2lzOWV6eXFVUEFxY1ItZXVKSmcwSW9zY0hQWThsSU5VNFdLMVdGdk9PVmZSeElTU0ZId1pzTW1XUUkxZXkwaDg3Z3ZRS3VSZURJ?oc=5) - Yahoo! Finance Canada
+## New headlines this run (0)
 
 _Automated research, not financial advice._
